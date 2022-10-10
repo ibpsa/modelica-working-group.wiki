@@ -42,14 +42,55 @@ Other business
 Participants
 ============
 
-| xxx
+| Aksahy Padwal, Covetool
+| Alessandro Maccarini, Aalborg University
+| Casper Fu, LBNL
+| Christian Vering, RWTH Aachen
+| Christoph Nytsch-Geusen, UdK Berlin
+| David Blum, LBNL
+| Dre Helms, LBNL
+| Ettore Zanetti, LBNL
+| Filip Jorissen, KU Leuven
+| Guowen Li, Texas A&M
+| Jelger Jansen, KU Leuven
+| Kathryn Hinkelman, Penn State
+| Klaas de Jonge, Ghent Univ.
+| Laura Maier, RWTH Aachen
+| Lisa Rivalin, Meta
+| Massimo Cimmino, Polytechnic Montreal
+| Mathur Kushagra, UdK Berlin
+| Mingjun Wei, Texas A&M
+| Mingzhe Liu, Texas A&M
+| Rossella Alesci, Polytechnico di Milano
+| Wenqi Jia, Texas A&M
+| Michael Wetter, LBNL
+| Zhiyao Yang, Texas A&M
 
 Minutes
 =======
 
-xxx
+After introductions, Michael Wetter presented the background, scope, IP and organization
+of the Modelica Working Group, based on
+https://github.com/ibpsa/modelica-working-group/blob/main/meetings/2022-10-10-kick-off/ibpsa-modelica-working-group.pdf
 
-New action items
-================
+Christoph Nytsch-Geusen stressed the importance to also consider
+how Modelica is used in context of other tools, such as AI.
 
-xxx
+Michael asked for volunteer for the role of Secretary.
+Participants that are interested should send an email to MWetter@lbl.gov
+by the end of the week (Sunday, October 17, 2022).
+
+Christoph Nytsch-Geusen said it would be good to add to ibpsa.org a site or link
+for registering for the Modelica Working Group, and for the other related
+projects that are being proposed, such as BOPTEST and DESTEST.
+
+Action items
+============
+
+Michael to finish financial setup for start funds with IBPSA Board.
+
+Michael to work with IBPSA Board on adding a link to ibpsa.org that explains
+people how to register.
+
+Participants that are interested in serving as the Secretary
+send an email to MWetter@lbl.gov by the end of the week (Sunday, October 17, 2022).
