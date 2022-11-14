@@ -22,7 +22,23 @@ Or Telephone:
 Agenda
 ------
 
-TBD
+Wet coil counter flow
+
+Modular heat pump (Fabian Wüllhorst)
+
+Fan efficiency based on Euler method (Hongxiang Fu)
+
+PV collector and electrical component models (Laura Maier)
+
+Creation of reduced order building models (Alessandro Maccharini)
+
+Refrigerant media (Christian Vering)
+
+New state selection (Michael Wetter)
+
+Equivalent borehole g functions (Massimo Cimmino)
+
+Weekly schedule (Filip Jorissen)
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
@@ -35,7 +51,61 @@ Participants
 Minutes
 =======
 
-xxx
+
+Wet coil counterflow
+--------------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1113
+This is stale since November 2020, and *Wet coil refactor 3* has been merged
+(https://github.com/lbl-srg/modelica-buildings/pull/2001).
+
+I think https://github.com/ibpsa/modelica-ibpsa/pull/1113 can be closed without merging?
+
+Modular heat pump
+-----------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1628
+
+
+PV collector and electrical component models
+--------------------------------------------
+
+New component `GlobalTiltedSurfacePerez`, https://github.com/ibpsa/modelica-ibpsa/pull/1656
+
+
+Fan efficiency based on Euler method
+------------------------------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1646
+
+
+Creation of reduced order building models
+-----------------------------------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1627
+
+Refrigerant media
+-----------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1180
+
+New state selection
+-------------------
+
+https://github.com/ibpsa/modelica-ibpsa/issues/1412
+
+Equivalent borehole g functions
+-------------------------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1623
+
+Weekly schedule
+---------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1602
+
+Progress on pull requests
+-------------------------
 
 New action items
 ================
@@ -45,4 +115,4 @@ xxx
 Previous action items
 =====================
 
-xxx
+None.
