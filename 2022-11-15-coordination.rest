@@ -24,6 +24,8 @@ Agenda
 
 Wet coil counter flow
 
+Mover assertion against unreasonable head (Michael Wetter)
+
 Modular heat pump (Fabian Wüllhorst)
 
 Fan efficiency based on Euler method (Hongxiang Fu)
@@ -60,6 +62,13 @@ This is stale since November 2020, and *Wet coil refactor 3* has been merged
 (https://github.com/lbl-srg/modelica-buildings/pull/2001).
 
 I think https://github.com/ibpsa/modelica-ibpsa/pull/1113 can be closed without merging?
+
+Mover assertion against unreasonable head
+-----------------------------------------
+
+Suggestion is to implement https://github.com/ibpsa/modelica-ibpsa/issues/1659
+
+
 
 Modular heat pump
 -----------------
