@@ -48,7 +48,20 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
+| David Blum
+| Massimo Cimmino
+| Katy Hinkelman
+| Dre Helmns
+| Klaas de Jonge
+| Alessandro Maccarini
+| Laura Maier
+| Kushagra Mathur
+| Aziz Mbaye
+| Christoph Nytsch-Geusen
+| Christian Vering
+| Scott West
+| Michael Wetter
+
 
 Minutes
 =======
@@ -69,11 +82,12 @@ Mover assertion against unreasonable head
 Suggestion is to implement https://github.com/ibpsa/modelica-ibpsa/issues/1659
 
 
-
 Modular heat pump
 -----------------
 
-https://github.com/ibpsa/modelica-ibpsa/pull/1628
+https://github.com/ibpsa/modelica-ibpsa/pull/1628.
+
+Work in progress.
 
 
 PV collector and electrical component models
@@ -81,11 +95,20 @@ PV collector and electrical component models
 
 New component `GlobalTiltedSurfacePerez`, https://github.com/ibpsa/modelica-ibpsa/pull/1656
 
+Laura plans to be done by end of this year with electrical models.
+
+Works on a simplified PV model with UdK Berlin, and works on validation with measurement data
+for different orientations with measured temperature and radiation data.
+
+Kushagra and Laura work battery model implementation including validation.
+
 
 Fan efficiency based on Euler method
 ------------------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1646
+
+Discuss offline.
 
 
 Creation of reduced order building models
@@ -93,33 +116,52 @@ Creation of reduced order building models
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
+Alessandro addressing comments.
+
 Refrigerant media
 -----------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
+
+Closed for now.
 
 New state selection
 -------------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
+Work in progress.
+
+
 Equivalent borehole g functions
 -------------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1623
+
+Massimo is almost done, works on CI testing due to a non-compliant
+Modelica construct.
+
 
 Weekly schedule
 ---------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
+Move forward with merge.
+
+Dre could implement a Data package with hot water draw profiles for different usages.
+
 Progress on pull requests
 -------------------------
+
+Most PR have been addressed in the call.
 
 New action items
 ================
 
-xxx
+All work on issues that they can address.
+
+Dre to provide Data package for new weekly schedule object (``IBPSA.Utilities.IO.Files.WeeklySchedule`).
 
 Previous action items
 =====================
