@@ -91,7 +91,8 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Next steps?
+Fabian is implementing 5 examples using the heat pump in different configurations. Should be done by Christmas and then ready for review. Michael and Fabian need to discuss offline about the bus connections.
+
 
 
 Fan efficiency based on Euler method
