@@ -75,7 +75,7 @@ Main features:
 General replaceable connector (DC,AC one phase, AC two phases,...).
 There are two main model packages one for DC and one for AC. Some models could be mode replaceable, but two separate packages were chosen for the sake of readability by the user.
 PV model and Wind turbine model introduced as sources for DC package.
-Two PV models were developed and validated from IEEE use cases. One is a 1 diode model and the other a 2 diode. They are a mix of physical and empirical models to make the equations simpler for the solver. Validation examples are present in ``Validation.PVSingleDiodeNISTValidation ``. Christoph is also planning to create a PV test bench in Aachen RWTH, where more validation cases could be created.
+Two PV models were developed and validated from IEEE use cases. One is a 1 diode model and the other a 2 diode. They are a mix of physical and empirical models to make the equations simpler for the solver. Validation examples are present in ``Validation.PVSingleDiodeNISTValidation`` . Christoph is also planning to create a PV test bench in Aachen RWTH, where more validation cases could be created.
 The PV model is structured in three different replaceable sub components (swap IV curves, mounting types for heat transfer correlations, radiation models)
 Q&A:
 Question 1: PV parameters available on datasheets? It may be useful to derive physical parameters starting from datasheets available parameters.
