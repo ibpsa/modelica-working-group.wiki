@@ -99,21 +99,25 @@ Fan efficiency based on Euler method
 ------------------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1646
-
-
+Casper presented updates on the fan model and in particular on the efficiency calculation.
+Q&A
+Question1: Care should be taken for default curves because smaller pumps/fans (residential) have much lower efficiencies with respect to their bigger commercial counterparts (would be interesting to add). 
+Question2: Issue with motor efficiency around 0 (No load), problem with spike in power, still unresolved (regularized for now). One proposal is to actually model the motor instead of using curves, but it would complicate the equations.
+Question3: What if we want to use our own efficiency curve? This new model is just a wrapper, so the old one with the ``per`` parameter exposed will be still available.
 
 Creation of reduced order building models
 -----------------------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
+Alessandro is still working on review comments. The main one remaining is about surface vectorization. After that it will be ready for merging.
 
 New state selection
 -------------------
+Nothing conclusive. Working on it with Dassault, Modelon and OpenModelica. Running on some issues on the solver side.
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Work in progress.
 
 
 Equivalent borehole g functions
@@ -121,8 +125,7 @@ Equivalent borehole g functions
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1623
 
-Massimo is almost done, works on CI testing due to a non-compliant
-Modelica construct.
+Massimo was not present at the meeting.
 
 
 Weekly schedule
@@ -133,12 +136,14 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1602
 Move forward with merge (requires new OpenModelica image from Michael,
 to be done soon as 0/0 divison in OMC is about to be fixed).
 
-Hot water profiles? (Dre)
+Hot water profile from Dre still not ready yet.
 
 New action items
 ================
 
-xxx
+- Anyone presentation to share?
+- Dre to provide Data package for new weekly schedule object (``IBPSA.Utilities.IO.Files.WeeklySchedule``).
+
 
 Previous action items
 =====================
