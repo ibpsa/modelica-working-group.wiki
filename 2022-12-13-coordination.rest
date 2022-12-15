@@ -44,7 +44,19 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
+Michael Wetter
+Ettore Zanetti
+Christoph Nytsch
+Alessandro Maccarini
+Dre Helmns
+Fabian Wuhllhorst
+Filip Jorissen
+H. Casper Fu
+Jelger Jensen
+Kathryn Grace Hinkelman
+Laura Maier
+Liu Mingzhe
+Wei Mingjun
 
 Minutes
 =======
@@ -57,7 +69,21 @@ Suggested new structure with 15 min presentation at beginning.
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-xxx
+Laura Meier presented work done on electrical package for IBPSA library.
+The package takes inspiration from Buildings electrical package developed by Marco Bonvini and expands on it. 
+Main features:
+General replaceable connector (DC,AC one phase, AC two phases,...).
+There are two main model packages one for DC and one for AC. Some models could be mode replaceable, but two separate packages were chosen for the sake of readability by the user.
+PV model and Wind turbine model introduced as sources for DC package.
+Two PV models were developed and validated from IEEE use cases. One is a 1 diode model and the other a 2 diode. They are a mix of physical and empirical models to make the equations simpler for the solver. Validation examples are present in ``Validation.PVSingleDiodeNISTValidation ``. Christoph is also planning to create a PV test bench in Aachen RWTH, where more validation cases could be created.
+The PV model is structured in three different replaceable sub components (swap IV curves, mounting types for heat transfer correlations, radiation models)
+Q&A:
+Question 1: PV parameters available on datasheets? It may be useful to derive physical parameters starting from datasheets available parameters.
+Answer: Single diode models can be parametrized with datasheets. two diode models cannot be directly parametrized. It would be useful to develop a database of pre parametrized models to choose from.
+Question 2: Why weatherBus was not used?
+Answer: Not all libraries use the weatherBus. Therefore in this way the model could be used by everyone. However, an additional wrapper should be added in libraries that do use the weatherBus (maybe use conditional components for ``lat`` and ``lon`` definitions)
+Questions 3: Connect heat pump with PV (electrical coupling)?
+Answer: Use-cases may not justify the model complications. Using Voltage and current instead of power would imply introducing power factor into the equations and new control issues (i.e. if control signal is 100% do power draw = 100% from line or I consider Voltage = 230 and power draw = electrical balance). One suggestion was to design models using the same approach as for pumps/fans by changing the causality of the equations.
 
 
 Modular heat pump
