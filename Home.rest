@@ -1,5 +1,5 @@
 This public wiki is used to organize the IBPSA Modelica Group.
 
-For a meeting schedule, see `Meetings <Meetings>`_.
+See `Meetings <Meetings>`_ for a meeting schedule, and the `mailing list <https://groups.google.com/g/ibpsa_modelica_working_group>`_ for announcements.
 
 For joint publications from this working group, add `this text <Acknowledgement>`_.
