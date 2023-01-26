@@ -104,10 +104,14 @@ Fan efficiency based on Euler method
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1646
 Casper presented updates on the fan model and in particular on the efficiency calculation.
+
 Q&A
-Question1: Care should be taken for default curves because smaller pumps/fans (residential) have much lower efficiencies with respect to their bigger commercial counterparts (would be interesting to add). 
-Question2: Issue with motor efficiency around 0 (No load), problem with spike in power, still unresolved (regularized for now). One proposal is to actually model the motor instead of using curves, but it would complicate the equations.
-Question3: What if we want to use our own efficiency curve? This new model is just a wrapper, so the old one with the ``per`` parameter exposed will be still available.
+
+Question1: Care should be taken for default curves because smaller pumps/fans (residential) have much lower efficiencies with respect to their bigger commercial counterparts (would be interesting to add).  
+Question2: Issue with motor efficiency around 0 (No load), problem with spike in power?  
+Answer: Still unresolved (regularized for now). One proposal is to actually model the motor instead of using curves, but it would complicate the equations.  
+Question3: What if we want to use our own efficiency curve?   
+Answer: This new model is just a wrapper, so the old one with the ``per`` parameter exposed will be still available.
 
 Creation of reduced order building models
 -----------------------------------------
