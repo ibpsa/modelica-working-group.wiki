@@ -44,19 +44,19 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-Michael Wetter
-Ettore Zanetti
-Christoph Nytsch
-Alessandro Maccarini
-Dre Helmns
-Fabian Wuhllhorst
-Filip Jorissen
-H. Casper Fu
-Jelger Jensen
-Kathryn Grace Hinkelman
-Laura Maier
-Liu Mingzhe
-Wei Mingjun
+Michael Wetter, 
+Ettore Zanetti, 
+Christoph Nytsch, 
+Alessandro Maccarini, 
+Dre Helmns,
+Fabian Wuhllhorst,
+Filip Jorissen,
+H. Casper Fu,
+Jelger Jensen,
+Kathryn Grace Hinkelman,
+Laura Maier,
+Liu Mingzhe,
+Wei Mingjun.
 
 Minutes
 =======
