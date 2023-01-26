@@ -1,7 +1,7 @@
 IBPSA Modelica Working Group
 ============================
 
-Date: March XX, 2022, TBD Pacific Times.
+Date: March 1, 2022, 7:00 - 8:00 Pacific Times.
 
 The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
