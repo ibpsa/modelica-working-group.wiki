@@ -80,13 +80,13 @@ The PV model is structured in three different replaceable sub components (swap I
 
 Q&A:
 
-Question 1: PV parameters available on datasheets? It may be useful to derive physical parameters starting from datasheets available parameters.
+Question 1: PV parameters available on datasheets? It may be useful to derive physical parameters starting from datasheets available parameters.  
 Answer: Single diode models can be parametrized with datasheets. two diode models cannot be directly parametrized. It would be useful to develop a database of pre parametrized models to choose from.
 
-Question 2: Why weatherBus was not used?
+Question 2: Why weatherBus was not used?  
 Answer: Not all libraries use the weatherBus. Therefore in this way the model could be used by everyone. However, an additional wrapper should be added in libraries that do use the weatherBus (maybe use conditional components for ``lat`` and ``lon`` definitions)
 
-Questions 3: Connect heat pump with PV (electrical coupling)?
+Questions 3: Connect heat pump with PV (electrical coupling)?  
 Answer: Use-cases may not justify the model complications. Using Voltage and current instead of power would imply introducing power factor into the equations and new control issues (i.e. if control signal is 100% do power draw = 100% from line or I consider Voltage = 230 and power draw = electrical balance). One suggestion was to design models using the same approach as for pumps/fans by changing the causality of the equations.
 
 
