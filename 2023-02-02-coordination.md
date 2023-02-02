@@ -57,7 +57,8 @@ Suggested new structure with 15 min presentation at beginning.
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-Final checks before Pull request
+Final checks before Pull request for electrical package and single diode model:
+https://github.com/ibpsa/modelica-ibpsa/issues/1575
 
 
 Modular heat pump
