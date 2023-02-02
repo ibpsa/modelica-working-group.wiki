@@ -57,7 +57,7 @@ Suggested new structure with 15 min presentation at beginning.
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-xxx
+Final checks before Pull request
 
 
 Modular heat pump
