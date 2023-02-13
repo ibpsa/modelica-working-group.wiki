@@ -44,7 +44,25 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
+Michael Wetter
+
+Ettore Zanetti
+
+Filip Jorissen
+
+Javier Arroyo
+
+Fabian Wullhorst
+
+Christian Vering
+
+H. Casper Fu
+
+Jelger Jansen 
+
+Laura Maier
+
+Saranya Anbarasu
 
 Minutes
 =======
@@ -54,7 +72,7 @@ Miscellaneous
 
 Suggested new structure with 15 min presentation at beginning.
 
-PV collector, battery and electrical component models
+HP model presentation https://github.com/ibpsa/modelica-ibpsa/pull/1628 by Fabian.  
 -----------------------------------------------------
 
 Final checks before Pull request for electrical package and single diode model:
