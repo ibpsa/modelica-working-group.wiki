@@ -24,13 +24,11 @@ Agenda
 
 Miscellaneous
 
+Next steps on ISO 13790 models (Alessandro Maccharini)
+
 PV collector, battery and electrical component models (Laura Maier)
 
 Modular heat pump (Fabian Wüllhorst)
-
-Fan efficiency based on Euler method (Hongxiang Fu)
-
-Creation of reduced order building models (Alessandro Maccharini)
 
 New state selection (Michael Wetter)
 
@@ -54,6 +52,15 @@ Miscellaneous
 
 Suggested new structure with 15 min presentation at beginning.
 
+Next steps on ISO 13790 models
+------------------------------
+
+Models are now merged:
+https://github.com/ibpsa/modelica-ibpsa/pull/1627
+
+Alessandro to discuss next steps.
+
+
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
@@ -66,19 +73,6 @@ Modular heat pump
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
 Next steps?
-
-
-Fan efficiency based on Euler method
-------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1646
-
-
-
-Creation of reduced order building models
------------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
 
 New state selection
