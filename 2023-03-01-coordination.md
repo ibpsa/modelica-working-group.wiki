@@ -22,7 +22,9 @@ Or Telephone:
 Agenda
 ------
 
-Miscellaneous
+Miscellaneous  
+
+Casper will give brief tutorial on new fan model parametrization (Casper - Hongxiang Fu)
 
 Next steps on ISO 13790 models (Alessandro Maccharini)
 
@@ -50,7 +52,7 @@ Minutes
 Miscellaneous
 -------------
 
-Suggested new structure with 15 min presentation at beginning.
+Casper will give brief tutorial on new fan model parametrization.
 
 Next steps on ISO 13790 models
 ------------------------------
@@ -58,13 +60,13 @@ Next steps on ISO 13790 models
 Models are now merged:
 https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
-Alessandro to discuss next steps.
+Michael still needs to make second review, close to be finished.
 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-xxx
+Laura close to pull request, she has some issues with cross checking the results (windows problem in getting reference results, in linux might work): https://github.com/ibpsa/modelica-ibpsa/issues/1575
 
 
 Modular heat pump
@@ -72,7 +74,9 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Next steps?
+Different name for the “BlacBoxStarter”?  
+Update on example models (running times)?  
+
 
 
 New state selection
@@ -80,7 +84,7 @@ New state selection
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Work in progress.
+Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
 
 Equivalent borehole g functions
@@ -88,8 +92,7 @@ Equivalent borehole g functions
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1623
 
-Massimo is almost done, works on CI testing due to a non-compliant
-Modelica construct.
+Just passed the test, it scales better with borefields with large numers Massimo implemented. So it will be merged.
 
 
 Weekly schedule
@@ -104,11 +107,10 @@ Hot water profiles? (Dre)
 
 New action items
 ================
-
-xxx
+Reviewers needed for Modelica 2023 https://2023.international.conference.modelica.org/. Joint paper from IBPSA Modelica working group?
 
 Previous action items
 =====================
 
-Nov 2022: Dre to provide Data package for new weekly schedule object (``IBPSA.Utilities.IO.Files.WeeklySchedule``).
+
 
