@@ -125,20 +125,18 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
 New state selection
 -------------------
-Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.  
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Work in progress.
+Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.  
 
 
 Equivalent borehole g functions
 -------------------------------
-Just passed the test, it scales better with borefields with large numers Massimo implemented. So it will be merged.
+
 https://github.com/ibpsa/modelica-ibpsa/pull/1623
 
-Massimo is almost done, works on CI testing due to a non-compliant
-Modelica construct.
+Just passed the test, it scales better with borefields with large numers Massimo implemented. So it will be merged.
 
 
 Weekly schedule
