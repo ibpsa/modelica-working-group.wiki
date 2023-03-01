@@ -22,11 +22,13 @@ Or Telephone:
 Agenda
 ------
 
-Miscellaneous  
+Miscellaneous
 
 Casper will give brief tutorial on new fan model parametrization (Casper - Hongxiang Fu)
 
 Next steps on ISO 13790 models (Alessandro Maccharini)
+
+Mover models (Casper)
 
 PV collector, battery and electrical component models (Laura Maier)
 
@@ -60,8 +62,11 @@ Next steps on ISO 13790 models
 Models are now merged:
 https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
-Michael still needs to make second review, close to be finished.
 
+Mover models
+------------
+
+Make `SpeedControlled_Nrpm` obsolete, https://github.com/ibpsa/modelica-ibpsa/issues/1704f
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -74,8 +79,8 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Different name for the “BlacBoxStarter”?  
-Update on example models (running times)?  
+Different name for the “BlacBoxStarter”?
+Update on example models (running times)?
 
 
 
@@ -91,6 +96,7 @@ Equivalent borehole g functions
 -------------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1623
+This is now merged.
 
 Just passed the test, it scales better with borefields with large numers Massimo implemented. So it will be merged.
 
@@ -101,7 +107,7 @@ Weekly schedule
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
 Move forward with merge (requires new OpenModelica image from Michael,
-to be done soon as 0/0 divison in OMC is about to be fixed).
+to be done soon as 0/0 division in OMC is about to be fixed).
 
 Hot water profiles? (Dre)
 
