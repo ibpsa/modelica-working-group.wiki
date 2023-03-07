@@ -49,11 +49,11 @@ Participants
 Michael Wetter  
 Ettore Zanetti  
 Filip Jorissen  
-H. Casper Fu
-Massimo Cimmino
-Alessandro Maccarini
-Dre Helms
-Jelger Jansen
+H. Casper Fu  
+Massimo Cimmino  
+Alessandro Maccarini  
+Dre Helms  
+Jelger Jansen  
 
 Minutes
 =======
