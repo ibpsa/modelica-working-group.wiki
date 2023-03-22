@@ -24,9 +24,7 @@ Agenda
 
 Miscellaneous
 
-Casper will give brief tutorial on new fan model parametrization (Casper - Hongxiang Fu)
-
-Next steps on ISO 13790 models (Alessandro Maccharini)
+Presentation on Aquifer Thermal Energy Storage (ATES) model that could included on the library. (Alessandro Maccarini)
 
 Mover models (Casper)
 
@@ -38,7 +36,7 @@ New state selection (Michael Wetter)
 
 Equivalent borehole g functions (Massimo Cimmino)
 
-Weekly schedule (Michael, Dre)
+Weekly schedule (Michael)
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
@@ -103,10 +101,7 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
 It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models..
 
-Hot water profiles (Dre)
----------------
-Dre said that he can look into it in the incoming months. 
-Ettore to reach out to DRE about presentation on PCM, when they want do it. 
+
 
 New action items
 ================
