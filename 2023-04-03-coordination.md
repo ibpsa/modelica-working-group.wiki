@@ -1,7 +1,7 @@
 IBPSA Modelica Working Group
 ============================
 
-Date: April 03, 2023, 8:00 - 9:00 Pacific Times.
+Date: March 1, 2022, 7:00 - 8:00 Pacific Times.
 
 The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
@@ -24,13 +24,15 @@ Agenda
 
 Miscellaneous
 
+Casper will give brief tutorial on new fan model parametrization (Casper - Hongxiang Fu)
+
+Next steps on ISO 13790 models (Alessandro Maccharini)
+
+Mover models (Casper)
+
 PV collector, battery and electrical component models (Laura Maier)
 
 Modular heat pump (Fabian Wüllhorst)
-
-Fan efficiency based on Euler method (Hongxiang Fu)
-
-Creation of reduced order building models (Alessandro Maccharini)
 
 New state selection (Michael Wetter)
 
@@ -44,7 +46,7 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
+xxx
 
 Minutes
 =======
@@ -52,12 +54,26 @@ Minutes
 Miscellaneous
 -------------
 
-Suggested new structure with 15 min presentation at beginning.
+Alessandro to give a presentation on Aquifer Thermal Energy Storage (ATES) model that could included on the library.
+
+Next steps on ISO 13790 models
+------------------------------
+
+Models are now merged:
+https://github.com/ibpsa/modelica-ibpsa/pull/1627
+
+Michael suggested to better show the difference between ISO13790 and BESTEST, there is a paper but maybe add to the documentation some of the charts (examples from the python script to generate results for the buildings library).
+
+Mover models
+------------
+
+Make `SpeedControlled_Nrpm` obsolete, https://github.com/ibpsa/modelica-ibpsa/issues/1704f
+Michael suggesting to remove models that remove RPM as in input as they behave like [0 1]. IDEAS does not use those, to be checked with Aachen. 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-xxx
+Laura close to pull request, she has some issues with cross checking the results (windows problem in getting reference results, in linux might work): https://github.com/ibpsa/modelica-ibpsa/issues/1575
 
 
 Modular heat pump
@@ -65,20 +81,9 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Next steps?
+Different name for the “BlacBoxStarter”?
+Update on example models (running times)?
 
-
-Fan efficiency based on Euler method
-------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1646
-
-
-
-Creation of reduced order building models
------------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
 
 New state selection
@@ -86,16 +91,9 @@ New state selection
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Work in progress.
+Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
 
-Equivalent borehole g functions
--------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1623
-
-Massimo is almost done, works on CI testing due to a non-compliant
-Modelica construct.
 
 
 Weekly schedule
@@ -103,18 +101,22 @@ Weekly schedule
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
-Move forward with merge (requires new OpenModelica image from Michael,
-to be done soon as 0/0 divison in OMC is about to be fixed).
+It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models..
 
-Hot water profiles? (Dre)
+Hot water profiles (Dre)
+---------------
+Dre said that he can look into it in the incoming months. 
+Ettore to reach out to DRE about presentation on PCM, when they want do it. 
 
 New action items
 ================
-
-xxx
+Fill doodle poll for next meetings (May,Jun,July), tentative dates were added.
 
 Previous action items
 =====================
+Joint paper from IBPSA Modelica working group?
+Michael: New paper, could be an update on the library and Modelica working group? Clarifying the use of the library. (People are still citing the ANNEX)
+Filip: Make a list of major changes and show if there is enough to make a paper.  10 year of joined Modelica development for basic models, allows us to collaborate and hopefully expand.  Maximize different expertise. 
 
-Nov 2022: Dre to provide Data package for new weekly schedule object (``IBPSA.Utilities.IO.Files.WeeklySchedule``).
+
 
