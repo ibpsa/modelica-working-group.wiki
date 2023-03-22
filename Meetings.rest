@@ -1,7 +1,7 @@
 Coordination meetings
 =====================
 
-* `Coordination Meeting - April 4, 2023 <2023-04-04-coordination>`_
+* `Coordination Meeting - April 3, 2023 <2023-04-03-coordination>`_
 
 * `Coordination Meeting - March 1, 2023 <2023-03-01-coordination>`_
 
