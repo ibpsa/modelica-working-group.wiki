@@ -28,8 +28,6 @@ PV collector, battery and electrical component models (Laura Maier)
 
 Modular heat pump (Fabian Wüllhorst)
 
-Fan efficiency based on Euler method (Hongxiang Fu)
-
 Creation of reduced order building models (Alessandro Maccharini)
 
 New state selection (Michael Wetter)
