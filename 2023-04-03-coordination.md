@@ -36,7 +36,9 @@ New state selection (Michael Wetter)
 
 Equivalent borehole g functions (Massimo Cimmino)
 
-Weekly schedule (Michael)
+Weekly schedule (Michael Wetter)
+
+Radiation issue simulating over 1y (Ettore Zanetti)
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
@@ -100,6 +102,12 @@ Weekly schedule
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
 It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models..
+
+Simulating over 1y
+---------------
+https://github.com/ibpsa/modelica-ibpsa/issues/1716
+
+When simulating more that 1y there are some errors in the diffuse radiation calculation due to `cloTim` going over the validity range for some of the equations. 
 
 
 
