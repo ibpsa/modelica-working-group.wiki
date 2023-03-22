@@ -113,6 +113,5 @@ xxx
 
 Previous action items
 =====================
-
-Nov 2022: Dre to provide Data package for new weekly schedule object (``IBPSA.Utilities.IO.Files.WeeklySchedule``).
+xxx
 
