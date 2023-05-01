@@ -22,19 +22,21 @@ Or Telephone:
 Agenda
 ------
 
-Miscellaneous
+Modelica Conference paper
+
+Modelica working group expert meeting Modelica conference 2023
 
 PV collector, battery and electrical component models (Laura Maier)
 
 Modular heat pump (Fabian Wüllhorst)
 
-Creation of reduced order building models (Alessandro Maccharini)
-
 New state selection (Michael Wetter)
 
 Equivalent borehole g functions (Massimo Cimmino)
 
-Weekly schedule (Michael, Dre)
+Weekly schedule (Michael Wetter)
+
+Radiation issue simulating over 1y (Ettore Zanetti)
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
@@ -42,20 +44,64 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
+xxx
 
 Minutes
 =======
+xxx
 
-Miscellaneous
--------------
+Expert meeting at Modelica conference 2023
+--------------
+Best option is probably the day after the conference, assuming there is no overlap in audience between the Modelica Design Meeting and the IBPSA Modelica Working Group (otherwise we would need to add another day or aim for Sunday; or Monday morning before the tutorials but this would only be 3 or 4 hours assuming tutorials start in the afternoon?). Attention with BOPTEST overlap too.
 
-Suggested new structure with 15 min presentation at beginning.
+Modelica paper
+--------------
+
+Alessandro: focus on new models of the past. Need to filter which models and how space to allocate to those models.
+Massimo: Also agrees.
+
+Select models, and coordinate with respective authors to see if they are interested in writing.
+
+Michael to develop outline, select models and coordinate with prospective authors.
+
+ATES model
+----------
+
+Alessandro gave a presentation on Aquifer Thermal Energy Storage (ATES) model that could included on the library.
+
+Outcome of a master thesis.
+
+Model initially developed in Matlab.
+
+Working on Modelica implementation and on how to compute pressure drop.
+Alessandro has data for pressure drop.
+Massimo: look at permeability from ground water well pumping. "Leaky well function"
+
+
+Next steps on ISO 13790 models
+------------------------------
+
+Models are now merged:
+https://github.com/ibpsa/modelica-ibpsa/pull/1627
+
+Michael suggested to better show the difference between ISO13790 and BESTEST, there is a paper but maybe add to the documentation some of the charts (examples from the python script to generate results for the buildings library).
+
+No time to work in past month.
+
+Mover models
+------------
+
+Make `SpeedControlled_Nrpm` obsolete, https://github.com/ibpsa/modelica-ibpsa/issues/1704
+Michael suggesting to remove models that remove RPM as in input as they behave like [0 1]. IDEAS does not use those, to be checked with Aachen.
+
+Filip to review.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-xxx
+Laura close to pull request, she has some issues with cross checking the results (windows problem in getting reference results, in linux might work): https://github.com/ibpsa/modelica-ibpsa/issues/1575
+
+No update.
 
 
 Modular heat pump
@@ -63,20 +109,10 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Next steps?
+Different name for the “BlacBoxStarter”?
+Update on example models (running times)?
 
-
-Fan efficiency based on Euler method
-------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1646
-
-
-
-Creation of reduced order building models
------------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
+No update.
 
 
 New state selection
@@ -84,16 +120,9 @@ New state selection
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Work in progress.
+Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
-
-Equivalent borehole g functions
--------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1623
-
-Massimo is almost done, works on CI testing due to a non-compliant
-Modelica construct.
+Michael waiting for OCT update.
 
 
 Weekly schedule
@@ -101,10 +130,17 @@ Weekly schedule
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
-Move forward with merge (requires new OpenModelica image from Michael,
-to be done soon as 0/0 divison in OMC is about to be fixed).
+It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models.
 
-Hot water profiles? (Dre)
+Simulating over 1y
+------------------
+
+https://github.com/ibpsa/modelica-ibpsa/issues/1716
+
+When simulating more that 1y there are some errors in the diffuse radiation calculation due to `cloTim` going over the validity range for some of the equations.
+
+Pull request merged into IBPSA
+
 
 New action items
 ================
@@ -113,5 +149,7 @@ xxx
 
 Previous action items
 =====================
-xxx
+Expert meeting: Aim for Thursday, or for Monday morning. Half a day for expert meeting. Ideally don't overlap with BOPTEST.
+
+
 
