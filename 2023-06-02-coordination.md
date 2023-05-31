@@ -48,7 +48,8 @@ Minutes
 Miscellaneous
 -------------
 
-Suggested new structure with 15 min presentation at beginning.
+Shall we do an IBPSA Modelica Library workshop at the Modelica conference?
+Application due June 12, 2023.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -103,5 +104,7 @@ xxx
 
 Previous action items
 =====================
-xxx
+
+Expert meeting: Aim for Thursday, or for Monday morning. Half a day for expert meeting. Ideally don't overlap with BOPTEST.
+
 
