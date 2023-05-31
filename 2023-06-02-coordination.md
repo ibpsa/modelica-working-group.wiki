@@ -34,8 +34,6 @@ New state selection (Michael Wetter)
 
 Equivalent borehole g functions (Massimo Cimmino)
 
-Weekly schedule (Michael, Dre)
-
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
 
@@ -66,13 +64,6 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 Next steps?
 
 
-Fan efficiency based on Euler method
-------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1646
-
-
-
 Creation of reduced order building models
 -----------------------------------------
 
@@ -101,8 +92,7 @@ Weekly schedule
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
-Move forward with merge (requires new OpenModelica image from Michael,
-to be done soon as 0/0 divison in OMC is about to be fixed).
+This is merged.
 
 Hot water profiles? (Dre)
 
