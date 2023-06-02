@@ -56,7 +56,7 @@ Dre PCM presentation
 
 Expert meeting at Modelica conference 2023
 --------------
-Confirmed for Thursday Morning
+Confirmed for Thursday morning after last da of the conference.
 
 Library paper
 --------------
