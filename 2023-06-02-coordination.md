@@ -140,7 +140,7 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
 Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
-OCT has been updated and ready for test.
+OCT has been updated and it is a work in progress.
 
 
 Weekly schedule
@@ -148,7 +148,9 @@ Weekly schedule
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
-It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models.
+Merged
+
+
 
 
 
