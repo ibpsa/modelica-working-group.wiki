@@ -44,25 +44,31 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-xxx
+Jelger Jansen 
+Filip Jorissen 
+Alessandro Maccarini 
+Michael Wetter 
+Ettore Zanetti
+Laura Maier 
+Dre Helmns 
+Fabian Wullhorst 
+H. Casper Fu 
+Kushagra Mathur 
+Xu Han 
+
 
 Minutes
 =======
-xxx
 
 Expert meeting at Modelica conference 2023
 --------------
-Best option is probably the day after the conference, assuming there is no overlap in audience between the Modelica Design Meeting and the IBPSA Modelica Working Group (otherwise we would need to add another day or aim for Sunday; or Monday morning before the tutorials but this would only be 3 or 4 hours assuming tutorials start in the afternoon?). Attention with BOPTEST overlap too.
+Best option is the day after the conference (Thursday 12 Oct) in the morning. To be coordinated with BOPTEST.
 
 Modelica paper
 --------------
 
-Alessandro: focus on new models of the past. Need to filter which models and how space to allocate to those models.
-Massimo: Also agrees.
 
-Select models, and coordinate with respective authors to see if they are interested in writing.
-
-Michael to develop outline, select models and coordinate with prospective authors.
+Michael was injured and cannot write, so paper will be submitted to journal and not to Modelica conference.
 
 ATES model
 ----------
@@ -101,7 +107,7 @@ PV collector, battery and electrical component models
 
 Laura close to pull request, she has some issues with cross checking the results (windows problem in getting reference results, in linux might work): https://github.com/ibpsa/modelica-ibpsa/issues/1575
 
-No update.
+No update. Currently working on Modelica conference paper with validation data.
 
 
 Modular heat pump
@@ -109,10 +115,7 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Different name for the “BlacBoxStarter”?
-Update on example models (running times)?
-
-No update.
+Writing documentation and examples. Ready for the review (Michael or someone from simulation research group will carry out review).
 
 
 New state selection
@@ -122,7 +125,7 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
 Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
-Michael waiting for OCT update.
+Received update from OCT, ready to test.
 
 
 Weekly schedule
@@ -131,13 +134,13 @@ Weekly schedule
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
 It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models.
+It still fails after OpenModelica update.
 
 Simulating over 1y
 ------------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1716
 
-When simulating more that 1y there are some errors in the diffuse radiation calculation due to `cloTim` going over the validity range for some of the equations.
 
 Pull request merged into IBPSA
 
