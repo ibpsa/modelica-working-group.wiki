@@ -28,6 +28,8 @@ PV collector, battery and electrical component models (Laura Maier)
 
 Modular heat pump (Fabian Wüllhorst)
 
+Reciprocating and scroll heat pump (Michael)
+
 Creation of reduced order building models (Alessandro Maccharini)
 
 New state selection (Michael Wetter)
@@ -51,6 +53,12 @@ Miscellaneous
 Shall we do an IBPSA Modelica Library workshop at the Modelica conference?
 Application due June 12, 2023.
 
+Expert Meeting at the Modelica Conference in Aachen
+---------------------------------------------------
+
+Thursday morning.
+
+
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
@@ -64,6 +72,13 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
 Next steps?
 
+
+Reciprocating and scroll heat pump
+----------------------------------
+
+Remove option for stage as an input.
+
+https://github.com/ibpsa/modelica-ibpsa/issues/1727
 
 Creation of reduced order building models
 -----------------------------------------
