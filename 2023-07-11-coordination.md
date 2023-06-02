@@ -22,19 +22,22 @@ Or Telephone:
 Agenda
 ------
 
-Miscellaneous
+Miscellanous
+
+Modelica working group expert meeting Modelica conference 2023
+
+IBPSA library paper
 
 PV collector, battery and electrical component models (Laura Maier)
 
 Modular heat pump (Fabian Wüllhorst)
 
-Creation of reduced order building models (Alessandro Maccharini)
-
 New state selection (Michael Wetter)
 
 Equivalent borehole g functions (Massimo Cimmino)
 
-Weekly schedule (Michael, Dre)
+Weekly schedule (Michael Wetter)
+
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
@@ -42,20 +45,77 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
+| Ettore Zanetti, LBNL
+| Michael Wetter, LBNL
 
 Minutes
 =======
 
-Miscellaneous
--------------
 
-Suggested new structure with 15 min presentation at beginning.
+Dre PCM presentation
+--------------
+Dre presented initial work on PCM storage and heat exchanger done during their PhD and a novel Modelica model based on SunAmp fine and tube heat exchanger. It's 2-D finite element model. It is still a work in progress and once it's more ready for feedback/review, a pull request to IBPSA will be made.
+
+Expert meeting at Modelica conference 2023
+--------------
+Possible idea for social event on Wednesday night (last day of the conference), open to modelica working group/BOPTEST people
+Potential program for the workshop: 
+Thursday the 12th of October 
+IBPSA meeting from 9 a.m. to 11:30 a.m. 
+Lab Tour 11:30 a.m. 12:30 p.m. 
+Lunch 12:30 p.m. – 1:30 p.m. 
+BOPTEST meeting 1:30 p.m. to 4/5 p.m. (Ask Dave about timing) 
+
+Ettore will make a google form asking
+-Number of partecipants (for Wed and Thu)
+-Need for parking (for Thu)
+-Leaving time (on Thu,mainly for BOTPEST meeting) 
+
+
+Michael proposed to make only one Modelica library workshop around IBPSA (instead of one for each library). The potential layout could be as follows: 
+- IBPSA current uses in research and industry. 
+- Simple examples using IBPSA Modelica models (training could be done using OpenModelica, it should be ready)
+- End of training the different Modelica libraries can be introduced, each with an feature highlight 
+
+Michael will make application (Fabian already contacted people responsible with informal application)
+
+
+Library paper
+--------------
+Michael injured. It's not going to be written for Modelica conference, moved to a journal paper. Topics and dates TBD.
+
+
+ATES model
+----------
+
+First version of the model and made pull request. Cannot run unit tests due to windows permissions, needs to switch to Linux. 
+From discussion it emerged that it might make more sense to put together extraction and injection wells to better handle pressure drops, and instead of having just two wells it could be an array of extraction wells and one of injection arrays. 
+
+
+Next steps on ISO 13790 models
+------------------------------
+
+Models are now merged:
+https://github.com/ibpsa/modelica-ibpsa/pull/1627
+
+Michael suggested to better show the difference between ISO13790 and BESTEST, there is a paper but maybe add to the documentation some of the charts (examples from the python script to generate results for the buildings library).
+
+No time to work in past month.
+
+Mover models
+------------
+
+Make `SpeedControlled_Nrpm` obsolete, https://github.com/ibpsa/modelica-ibpsa/issues/1704
+Michael suggesting to remove models that remove RPM as in input as they behave like [0 1]. IDEAS does not use those, to be checked with Aachen.
+
+It has been merged.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-xxx
+Laura close to pull request, she has some issues with cross checking the results (windows problem in getting reference results, in linux might work): https://github.com/ibpsa/modelica-ibpsa/issues/1575
+
+Still working on Modelica conference paper due to issue on validation data.
 
 
 Modular heat pump
@@ -63,20 +123,7 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Next steps?
-
-
-Fan efficiency based on Euler method
-------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1646
-
-
-
-Creation of reduced order building models
------------------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
+Almost finished. Added USA data and model is able to handle ASHRAE data. Documentation almost finalized. Casper might do final review.
 
 
 New state selection
@@ -84,16 +131,9 @@ New state selection
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Work in progress.
+Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
-
-Equivalent borehole g functions
--------------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1623
-
-Massimo is almost done, works on CI testing due to a non-compliant
-Modelica construct.
+OCT has been updated and it is a work in progress.
 
 
 Weekly schedule
@@ -101,17 +141,21 @@ Weekly schedule
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
-Move forward with merge (requires new OpenModelica image from Michael,
-to be done soon as 0/0 divison in OMC is about to be fixed).
+Merged
 
-Hot water profiles? (Dre)
+
+
+
 
 New action items
 ================
 
-xxx
+IBPSA modelica working group landing page (picture?)
 
 Previous action items
 =====================
-xxx
+Expert meeting: Confirmed Thursday Morning
+
+
+
 
