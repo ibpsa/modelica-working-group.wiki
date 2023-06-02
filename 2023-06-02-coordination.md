@@ -45,36 +45,58 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-xxx
+| Alessandro Maccarini, Aalborg University
+| Casper Fu, LBNL
+| Christoph Nytsch-Geusen, UdK Berlin
+| Dre Helmns, Harvey Mudd College
+| Ettore Zanetti, LBNL
+| Filip Jorissen, BuilTwins
+| Jelger Jansen, KU Leuven
+| Massimo Cimmino, Polytechnic Montreal
+| Michael Wetter, LBNL
 
 Minutes
 =======
-xxx
+
 
 Dre PCM presentation
 --------------
+Dre presented initial work on PCM storage and heat exchanger done during their PhD and a novel Modelica model based on SunAmp fine and tube heat exchanger. It's 2-D finite element model. It is still a work in progress and once it's more ready for feedback/review, a pull request to IBPSA will be made.
 
 Expert meeting at Modelica conference 2023
 --------------
-Confirmed for Thursday morning after last da of the conference.
+Possible idea for social event on Wednesday night (last day of the conference), open to modelica working group/BOPTEST people
+Potential program for the workshop: 
+Thursday the 12th of October 
+IBPSA meeting from 9 a.m. to 11:30 a.m. 
+Lab Tour 11:30 a.m. 12:30 p.m. 
+Lunch 12:30 p.m. – 1:30 p.m. 
+BOPTEST meeting 1:30 p.m. to 4/5 p.m. (Ask Dave about timing) 
+
+Ettore will make a google form asking
+-Number of partecipants (for Wed and Thu)
+-Need for parking (for Thu)
+-Leaving time (on Thu,mainly for BOTPEST meeting) 
+
+
+Michael proposed to make only one Modelica library workshop around IBPSA (instead of one for each library). The potential layout could be as follows: 
+- IBPSA current uses in research and industry. 
+- Simple examples using IBPSA Modelica models (training could be done using OpenModelica, it should be ready)
+- End of training the different Modelica libraries can be introduced, each with an feature highlight 
+
+Michael will make application (Fabian already contacted people responsible with informal application)
+
 
 Library paper
 --------------
-Michael injured. It's not going to be writte for Modelica conference
+Michael injured. It's not going to be written for Modelica conference, moved to a journal paper. Topics and dates TBD.
 
 
 ATES model
 ----------
 
-Alessandro gave a presentation on Aquifer Thermal Energy Storage (ATES) model that could included on the library.
-
-Outcome of a master thesis.
-
-Model initially developed in Matlab.
-
-Working on Modelica implementation and on how to compute pressure drop.
-Alessandro has data for pressure drop.
-Massimo: look at permeability from ground water well pumping. "Leaky well function"
+First version of the model and made pull request. Cannot run unit tests due to windows permissions, needs to switch to Linux. 
+From discussion it emerged that it might make more sense to put together extraction and injection wells to better handle pressure drops, and instead of having just two wells it could be an array of extraction wells and one of injection arrays. 
 
 
 Next steps on ISO 13790 models
@@ -93,14 +115,14 @@ Mover models
 Make `SpeedControlled_Nrpm` obsolete, https://github.com/ibpsa/modelica-ibpsa/issues/1704
 Michael suggesting to remove models that remove RPM as in input as they behave like [0 1]. IDEAS does not use those, to be checked with Aachen.
 
-Filip to review.
+It has been merged.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
 Laura close to pull request, she has some issues with cross checking the results (windows problem in getting reference results, in linux might work): https://github.com/ibpsa/modelica-ibpsa/issues/1575
 
-No update.
+Still working on Modelica conference paper due to issue on validation data.
 
 
 Modular heat pump
@@ -108,10 +130,7 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Different name for the “BlacBoxStarter”?
-Update on example models (running times)?
-
-No update.
+Almost finished. Added USA data and model is able to handle ASHRAE data. Documentation almost finalized. Casper might do final review.
 
 
 New state selection
@@ -121,7 +140,7 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
 Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
-Michael waiting for OCT update.
+OCT has been updated and ready for test.
 
 
 Weekly schedule
@@ -131,20 +150,12 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1602
 
 It seems more involved than expected, since it requires handle string connectors division 0/0  on OpenModelica, in fluidflow models.
 
-Simulating over 1y
-------------------
-
-https://github.com/ibpsa/modelica-ibpsa/issues/1716
-
-When simulating more that 1y there are some errors in the diffuse radiation calculation due to `cloTim` going over the validity range for some of the equations.
-
-Pull request merged into IBPSA
 
 
 New action items
 ================
 
-xxx
+IBPSA modelica working group landing page (picture?)
 
 Previous action items
 =====================
