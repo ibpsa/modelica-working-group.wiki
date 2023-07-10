@@ -26,6 +26,8 @@ Miscellanous (Website, Doodle new meetings, Google Form)
 
 Modelica working group expert meeting Modelica conference 2023
 
+Modelica Conference Trainings Workshop
+
 IBPSA library paper (Michael Wetter)
 
 ATES model (Alessandro Maccarini)
@@ -72,6 +74,9 @@ Ettore will make a google form asking
 -Need for parking (for Thu)
 -Leaving time (on Thu,mainly for BOTPEST meeting) 
 
+
+Modelica Conference Trainings Workshop
+--------------------------------------
 
 Michael proposed to make only one Modelica library workshop around IBPSA (instead of one for each library). The potential layout could be as follows: 
 - IBPSA current uses in research and industry. 
