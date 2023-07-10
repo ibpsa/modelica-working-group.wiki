@@ -88,8 +88,7 @@ Michael injured. It's not going to be written for Modelica conference, moved to 
 ATES model
 ----------
 
-First version of the model and made pull request. Cannot run unit tests due to windows permissions, needs to switch to Linux. 
-From discussion it emerged that it might make more sense to put together extraction and injection wells to better handle pressure drops, and instead of having just two wells it could be an array of extraction wells and one of injection arrays. 
+Update from Alessandro: currently working on the development of a two-well ATES model, which consists of a warm and cold well. Circulation pumps are included in the model, which exposes input connectors for controlling the water flow rate. Moreover, a multiplier is used to scale up the capacity of the aquifer, accounting for multiple warm and cold wells.
 
 
 Next steps on ISO 13790 models
@@ -98,9 +97,7 @@ Next steps on ISO 13790 models
 Models are now merged:
 https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
-Michael suggested to better show the difference between ISO13790 and BESTEST, there is a paper but maybe add to the documentation some of the charts (examples from the python script to generate results for the buildings library).
-
-No time to work in past month.
+Alessandro Updates : BESTEST results have been updated. Still working on the Python file that generates the plots automatically (I have been in touch with Jianjun)
 
 Mover models
 ------------
