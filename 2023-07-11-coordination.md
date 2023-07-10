@@ -59,12 +59,12 @@ Dre presented initial work on PCM storage and heat exchanger done during their P
 Expert meeting at Modelica conference 2023
 --------------
 Possible idea for social event on Wednesday night (last day of the conference), open to modelica working group/BOPTEST people
-Potential program for the workshop: 
+New Proposal program for the workshop: 
 Thursday the 12th of October 
-IBPSA meeting from 9 a.m. to 11:30 a.m. 
+BOPTEST meeting from 9 a.m. to 11:30 a.m. 
 Lab Tour 11:30 a.m. 12:30 p.m. 
 Lunch 12:30 p.m. – 1:30 p.m. 
-BOPTEST meeting 1:30 p.m. to 4/5 p.m. (Ask Dave about timing) 
+IBPSA Modelica Working group meeting 1:30 p.m. to 4/5 p.m.  
 
 Ettore will make a google form asking
 -Number of partecipants (for Wed and Thu)
