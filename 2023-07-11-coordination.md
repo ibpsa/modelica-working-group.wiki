@@ -52,9 +52,7 @@ Minutes
 =======
 
 
-Dre PCM presentation
---------------
-Dre presented initial work on PCM storage and heat exchanger done during their PhD and a novel Modelica model based on SunAmp fine and tube heat exchanger. It's 2-D finite element model. It is still a work in progress and once it's more ready for feedback/review, a pull request to IBPSA will be made.
+
 
 Expert meeting at Modelica conference 2023
 --------------
