@@ -22,7 +22,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Website)
+Miscellanous (Website, Doodle new meetings, Google Form)
 
 Modelica working group expert meeting Modelica conference 2023
 
