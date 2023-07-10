@@ -22,11 +22,15 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (IBPSA Modelica Working group website)
+Miscellanous (Website)
 
 Modelica working group expert meeting Modelica conference 2023
 
-IBPSA library paper
+IBPSA library paper (Michael Wetter)
+
+ATES model (Alessandro Maccarini)
+
+ISO 13790 models (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
 
@@ -34,9 +38,8 @@ Modular heat pump (Fabian Wüllhorst)
 
 New state selection (Michael Wetter)
 
-Equivalent borehole g functions (Massimo Cimmino)
 
-Weekly schedule (Michael Wetter)
+
 
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
@@ -89,7 +92,7 @@ ATES model
 Update from Alessandro: currently working on the development of a two-well ATES model, which consists of a warm and cold well. Circulation pumps are included in the model, which exposes input connectors for controlling the water flow rate. Moreover, a multiplier is used to scale up the capacity of the aquifer, accounting for multiple warm and cold wells.
 
 
-Next steps on ISO 13790 models
+ISO 13790 models
 ------------------------------
 
 Models are now merged:
@@ -97,13 +100,7 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1627
 
 Alessandro Updates : BESTEST results have been updated. Still working on the Python file that generates the plots automatically (I have been in touch with Jianjun)
 
-Mover models
-------------
 
-Make `SpeedControlled_Nrpm` obsolete, https://github.com/ibpsa/modelica-ibpsa/issues/1704
-Michael suggesting to remove models that remove RPM as in input as they behave like [0 1]. IDEAS does not use those, to be checked with Aachen.
-
-It has been merged.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -131,12 +128,6 @@ Michael work on model initialization? Difference of pressure instead of absolute
 OCT has been updated and it is a work in progress.
 
 
-Weekly schedule
----------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1602
-
-Merged
 
 
 
@@ -145,7 +136,7 @@ Merged
 New action items
 ================
 
-IBPSA modelica working group landing page (picture?)
+IBPSA modelica working group landing page (new image, participants)
 
 Previous action items
 =====================
