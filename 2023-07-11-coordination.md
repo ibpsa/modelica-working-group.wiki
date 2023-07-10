@@ -22,7 +22,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous
+Miscellanous (IBPSA Modelica Working group website)
 
 Modelica working group expert meeting Modelica conference 2023
 
