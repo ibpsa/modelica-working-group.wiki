@@ -95,7 +95,7 @@ Modelica Conference Trainings Workshop
 Michael proposed to make only one Modelica library workshop around IBPSA (instead of one for each library). The potential layout could be as follows: 
 - IBPSA current uses in research and industry. 
 - Simple examples using IBPSA Modelica models (It will be done using OpenModelica), (Filip has documentation to share)
-[https://github.com/open-ideas/__CrashCourse__/blob/master/Exercises/Exercise%202/Latex/Exercise2.pdf], Volunteers to update the documentation and add intermediate models can reach out to Ettore or Michael (Dre volunteered so far and also they could be the lead in conducting the training part of the workshop). Furthermore, there should be a representative for each library and someone from Open Modelica.
+https://github.com/open-ideas/__CrashCourse__/blob/master/Exercises/Exercise%202/Latex/Exercise2.pdf, Volunteers to update the documentation and add intermediate models can reach out to Ettore or Michael (Dre volunteered so far and also they could be the lead in conducting the training part of the workshop). Furthermore, there should be a representative for each library and someone from Open Modelica.
 - End of training the different Modelica libraries can be introduced, each with an feature highlight 
 
 Michael made application (Fabian confirmed spot, formal confirmation will arrive in mid August)
