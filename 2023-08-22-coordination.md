@@ -60,7 +60,7 @@ Minutes
 
 Website
 --------------
-Modelica Working Group website soon to be online.
+Modelica Working Group online.
 If anyone wants to develop a new image for the landing page reach out to Ettore.
 Check if you are included among the participants, if not fill the Google Form and Ettore will add you.
 If you have a publication or an application abstract that you want to add reach out to Ettore to add it. 
@@ -146,12 +146,11 @@ OCT has been updated and it is a work in progress.
 New action items
 ================
 
-IBPSA modelica working group landing page (new image, participants)
+------------
 
 Previous action items
 =====================
-Expert meeting: Confirmed Thursday Morning
-
+IBPSA modelica working group landing page (new image, participants)
 
 
 
