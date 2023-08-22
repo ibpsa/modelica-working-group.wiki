@@ -1,7 +1,7 @@
 IBPSA Modelica Working Group
 ============================
 
-Date: July 11, 2023, 8:00 - 9:00 Pacific Times.
+Date: November 6, 2023, 8:00 - 9:00 Pacific Times.
 
 The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
