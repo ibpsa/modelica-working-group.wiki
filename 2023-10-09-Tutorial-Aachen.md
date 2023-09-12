@@ -49,10 +49,12 @@ Draft Agenda
  - Michael Wetter (Berkeley Lab)
 
 
-4:30 Short overview of the libraries that use IBPSA as their core library
+4:30 Short overview of the libraries that use IBPSA as their core library (5 min each)
  - AixLib (Laura Maier, RTWH Aachen)
  - BuildingSystems (Christoph Nytsch-Geusen, UdK Berlin)
  - Buildings (Michael Wetter, Berkeley Lab)
  - IDEAS (Jelger Jansen, KU Leuven)
+
+4:50 Concluding remarks
 
 4:30 Coffee break, followed by vendor presentations
