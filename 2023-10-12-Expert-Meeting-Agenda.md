@@ -3,7 +3,7 @@ Draft Agenda
 
 Date: October 12, 2023
 
-Location: RWTH Aachen
+Location: Energy Research Center, Mathieustraße 10, 50274 Aachen: https://goo.gl/maps/5kYKHy5eD4xbqoA87 Rooms 00.17 up to 00.21.
 
 ------------------------------------------------------------------------
 
@@ -32,7 +32,7 @@ https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-12-ex
  * What is needed for wide usage?
  * What do teams contribute to OpenModelica?
 
-15:40 Continuous integration pipeline for Modelica libraries (Fabian Wuellhorst (?), Michael Wetter)
+15:40 Continuous integration pipeline for Modelica libraries (Fabian Wuellhorst, Michael Wetter)
 
 15:50 Publications
 * Text for acknowledgements section (https://github.com/ibpsa/modelica-working-group/wiki/Acknowledgement)
