@@ -17,8 +17,8 @@ The workshop will give an introduction to OMEdit and present best practices for 
 Prerequisites
 -------------
 
-- Computer with OpenModelica 1.21.0 (https://openmodelica.org/)
-- IBPSA Library, download as https://github.com/ibpsa/modelica-ibpsa/archive/refs/heads/issue1785_modelicaConfTutorial.zip
+- Computer with OpenModelica (https://openmodelica.org/). Use version 1.21.0, or later development builds should also work.
+- IBPSA Library, download from https://github.com/ibpsa/modelica-ibpsa/archive/refs/heads/issue1785_modelicaConfTutorial.zip
 
 ------------------------------------------------------------------------
 
