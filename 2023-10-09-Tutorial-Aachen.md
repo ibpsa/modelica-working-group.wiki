@@ -1,5 +1,5 @@
-Draft Agenda
-============
+Modelica IBPSA Tutorial
+=======================
 
 Date: October 9, 2023
 
@@ -26,6 +26,9 @@ Slides are available at
 https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-09-tutorial-aachen
 
 ------------------------------------------------------------------------
+
+Draft Agenda
+------------
 
 1:30 Fundamentals of modeling thermofluid flow systems (Michael Wetter)
 
