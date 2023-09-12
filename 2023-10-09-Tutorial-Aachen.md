@@ -5,7 +5,18 @@ Date: October 9, 2023
 
 Location: Room Oxygen
 
-Prerequisites:
+
+Overview
+--------
+
+This workshop teaches fundamentals for HVAC and control modeling using the Modelica IBPSA Library – the core of the Modelica AixLib, Buildings, BuildingSystems and IDEAS Libraries – and OpenModelica’s OMEdit.
+
+The workshop will give an introduction to OMEdit and present best practices for modeling HVAC and control systems with Modelica for new users. Participants will conduct hands-on exercises using OMEdit and the Modelica IBPSA Library. The workshop will close with an overview of the four libraries that use the Modelica IBPSA Library as their core, i.e., the AixLib, Buildings, BuildingSystems and IDEAS Libraries.
+
+
+Prerequisites
+-------------
+
 - Computer with OpenModelica 1.21.0 (https://openmodelica.org/)
 - IBPSA Library, download as https://github.com/ibpsa/modelica-ibpsa/archive/refs/heads/issue1785_modelicaConfTutorial.zip
 
