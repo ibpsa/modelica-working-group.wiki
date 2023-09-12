@@ -35,10 +35,17 @@ Draft Agenda
 1:45 Fundamentals of OMEdit
 
 2:00 Hands on exercise: Modeling thermofluid flow system
+ - Dre Helms (Harvey Mudd College)
+ - Christoph Nytsch-Geusen (UdK Berlin)
+ - Michael Wetter (Berkeley Lab)
 
 2:30 Coffee break
 
 3:00 Hands on exercise: Modeling thermofluid flow system
+ - Dre Helms (Harvey Mudd College)
+ - Christoph Nytsch-Geusen (UdK Berlin)
+ - Michael Wetter (Berkeley Lab)
+
 
 4:30 Short overview of the libraries that use IBPSA as their core library
  - AixLib
