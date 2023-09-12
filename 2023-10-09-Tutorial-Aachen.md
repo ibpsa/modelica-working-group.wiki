@@ -31,11 +31,11 @@ https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-09-tu
 
 1:45 Fundamentals of OMEdit
 
-2:00 Hands on exercise: Modeling thermofluid flow system.
+2:00 Hands on exercise: Modeling thermofluid flow system
 
 2:30 Coffee break
 
-3:00 Hands on exercise: Modeling thermofluid flow system.
+3:00 Hands on exercise: Modeling thermofluid flow system
 
 4:30 Short overview of the libraries that use IBPSA as their core library
  - AixLib
@@ -43,4 +43,4 @@ https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-09-tu
  - Buildings (Michael Wetter)
  - IDEAS (Jelger Jansen)
 
-4:30 Coffee break, followed by vendor presentations.
+4:30 Coffee break, followed by vendor presentations
