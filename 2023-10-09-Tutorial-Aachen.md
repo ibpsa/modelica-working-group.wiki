@@ -36,6 +36,7 @@ Draft Agenda
 
 2:00 Hands on exercise: Modeling thermofluid flow system
  - Dre Helms (Harvey Mudd College)
+ - Jelger Jansen (KU Leuven)
  - Christoph Nytsch-Geusen (UdK Berlin)
  - Michael Wetter (Berkeley Lab)
 
@@ -43,6 +44,7 @@ Draft Agenda
 
 3:00 Hands on exercise: Modeling thermofluid flow system
  - Dre Helms (Harvey Mudd College)
+ - Jelger Jansen (KU Leuven)
  - Christoph Nytsch-Geusen (UdK Berlin)
  - Michael Wetter (Berkeley Lab)
 
