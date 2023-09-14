@@ -5,7 +5,7 @@ Expert Meeting and Tutorials
    Registration via conference registration system.
 
 * `Expert Meeting Aachen - October 12, 2023 <2023-10-12-Expert-Meeting-Agenda>`_
-   Registration is open until 30th of September.
+   Registration is open until 30th of September via the conference web site: https://2023.international.conference.modelica.org/.
 
 Coordination meetings
 =====================
