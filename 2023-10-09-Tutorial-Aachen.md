@@ -5,6 +5,8 @@ Date: October 9, 2023
 
 Location: Room Oxygen
 
+Registration via conference registration system.
+
 
 Overview
 --------
