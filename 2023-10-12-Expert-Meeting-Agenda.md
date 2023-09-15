@@ -8,7 +8,9 @@ Location: Energy Research Center, Mathieustraße 10, 50274 Aachen: https://goo.g
 ------------------------------------------------------------------------
 
 Slides are available at
-https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-12-expert-meeting-aachen
+https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-12-expert-meeting-aachen.
+
+This meeting is in-person only.
 
 ------------------------------------------------------------------------
 
