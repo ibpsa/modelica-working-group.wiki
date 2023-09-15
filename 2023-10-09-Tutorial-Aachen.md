@@ -6,6 +6,7 @@ Date: October 9, 2023
 Location: Room Oxygen
 
 Registration via conference registration system.
+This meeting is in-person only.
 
 
 Overview
