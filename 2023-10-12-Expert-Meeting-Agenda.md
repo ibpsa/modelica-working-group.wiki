@@ -26,6 +26,7 @@ This meeting is in-person only.
   * thermal storage
   * better ground coupling of (uninsulated pipes)
   * more geothermal (horizontal loop, slinky loop, others)
+  * enthalpy and energy recovery wheel
   * validation of models
   * more tutorials
   * preconfigured controls
