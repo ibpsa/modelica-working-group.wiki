@@ -22,7 +22,13 @@ This meeting is in-person only.
 
 13:15 Recent updates in libraries that may be of interest to be moved to IBPSA (tentatively 10 to 15 min each)
  * Control Description Language (https://simulationresearch.lbl.gov/modelica/releases/v10.0.0/help/Buildings_Controls_OBC_CDL.html and ASHRAE Standard 223P https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes )
- * Others (send email to Michael Wetter by Sep 19 with title, speaker and if available link to model)
+ * Discussions about others and future development, such as
+  * thermal storage
+  * better ground coupling of (uninsulated pipes)
+  * more geothermal (horizontal loop, slinky loop, others)
+  * validation of models
+  * more tutorials
+  * preconfigured controls
 
 14:30 Upcoming work plans, list of institutes who committed to contribute  (Michael Wetter)
 
