@@ -24,7 +24,8 @@ This meeting is in-person only.
  * Control Description Language (https://simulationresearch.lbl.gov/modelica/releases/v10.0.0/help/Buildings_Controls_OBC_CDL.html and ASHRAE Standard 223P https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes )
  * Discussions about others and future development, such as
   * thermal storage
-  * better ground coupling of (uninsulated pipes)
+  * better dynamic ground coupling of long (uninsulated) district pipes
+  * CHP and organic Rankine cycle
   * more geothermal (horizontal loop, slinky loop, others)
   * enthalpy and energy recovery wheel
   * validation of models
