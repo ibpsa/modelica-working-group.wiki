@@ -22,7 +22,6 @@ This meeting is in-person only.
 
 13:45 Recent updates in libraries that may be of interest to be moved to IBPSA (tentatively 10 to 15 min each)
  * Control Description Language (https://simulationresearch.lbl.gov/modelica/releases/v10.0.0/help/Buildings_Controls_OBC_CDL.html and ASHRAE Standard 223P https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes )
- * Solar thermal models - status and differences in implementations in existing libraries (Christoph Nytsch-Geusen)
  * Others (send email to Michael Wetter by Sep 19 with title, speaker and if available link to model)
 
 15:00 Upcoming work plans, list of institutes who committed to contribute  (Michael Wetter)
