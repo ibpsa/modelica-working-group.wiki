@@ -20,7 +20,7 @@ The workshop will give an introduction to OMEdit and present best practices for 
 Prerequisites
 -------------
 
-- Computer with OpenModelica (https://openmodelica.org/). Use version 1.21.0, or later development builds should also work.
+- Computer with OpenModelica (https://openmodelica.org/). Use version 1.22.0 beta, or later development builds should also work.
 - IBPSA Library, download from https://github.com/ibpsa/modelica-ibpsa/archive/refs/heads/issue1785_modelicaConfTutorial.zip
 
 ------------------------------------------------------------------------
@@ -30,8 +30,8 @@ https://github.com/ibpsa/modelica-working-group/tree/main/meetings/2023-10-09-tu
 
 ------------------------------------------------------------------------
 
-Draft Agenda
-------------
+Agenda
+------
 
 1:30 Fundamentals of modeling thermofluid flow systems (Michael Wetter)
 
