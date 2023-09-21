@@ -35,9 +35,10 @@ Draft Agenda
 
 1:30 Fundamentals of modeling thermofluid flow systems (Michael Wetter)
 
-1:45 Fundamentals of OMEdit
+1:45 Fundamentals of OMEdit (Francesco Casella)
 
 2:00 Hands on exercise: Modeling thermofluid flow system
+ - Francesco Casella (Open Source Modelica Consortium and Politecnico di Milano)
  - Dre Helms (Harvey Mudd College)
  - Jelger Jansen (KU Leuven)
  - Christoph Nytsch-Geusen (UdK Berlin)
@@ -46,6 +47,7 @@ Draft Agenda
 2:30 Coffee break
 
 3:00 Hands on exercise: Modeling thermofluid flow system
+ - Francesco Casella (Open Source Modelica Consortium and Politecnico di Milano)
  - Dre Helms (Harvey Mudd College)
  - Jelger Jansen (KU Leuven)
  - Christoph Nytsch-Geusen (UdK Berlin)
