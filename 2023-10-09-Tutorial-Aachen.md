@@ -21,7 +21,7 @@ Prerequisites
 -------------
 
 - Computer with OpenModelica (https://openmodelica.org/). Use version 1.22.0 beta, or later development builds should also work.
-- IBPSA Library, download from https://github.com/ibpsa/modelica-ibpsa/archive/refs/heads/issue1785_modelicaConfTutorial.zip
+- IBPSA Library, download from https://github.com/ibpsa/modelica-ibpsa/archive/dda432702f3b8834fa4d41a2aa1ae479ac1c47a9.zip
 
 ------------------------------------------------------------------------
 
