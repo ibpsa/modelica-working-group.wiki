@@ -20,7 +20,9 @@ The workshop will give an introduction to OMEdit and present best practices for 
 Prerequisites
 -------------
 
-- Computer with OpenModelica (https://openmodelica.org/). Use version 1.22.0 beta, or later development builds should also work.
+- Computer with OpenModelica (https://openmodelica.org/). Use version 1.22.0 beta. 
+   - For Windows, an installer is at https://build.openmodelica.org/omc/builds/windows/releases/1.22/maintenance/64bit/
+   - For Linux, use the 'stable' Linux version from https://openmodelica.org/download/download-linux/, which points to the HEAD of the maintenance/v1.22
 - IBPSA Library, download from https://github.com/ibpsa/modelica-ibpsa/archive/dda432702f3b8834fa4d41a2aa1ae479ac1c47a9.zip
 
 ------------------------------------------------------------------------
