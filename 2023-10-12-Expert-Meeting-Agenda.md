@@ -16,7 +16,7 @@ This meeting is in-person only.
 
 11:00 Lab tour
 
-12:00 Lunch - Location TBD
+12:00 Lunch - Location: Energy Research Center, Mathieustraße 10, 50274 Aachen
 
 13:00 Introduction of participants (all, 15 min)
 
