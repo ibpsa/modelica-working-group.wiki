@@ -32,6 +32,8 @@ This meeting is in-person only.
    * more tutorials
    * preconfigured controls
 
+14:15 OpenScale project
+
 14:30 Upcoming work plans, list of institutes who committed to contribute  (Michael Wetter)
 
 14:45 Break
