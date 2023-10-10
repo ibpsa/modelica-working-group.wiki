@@ -20,7 +20,7 @@ This meeting is in-person only.
 
 13:00 Introduction of participants (all, 15 min)
 
-      Project sponsorship.
+      - Project sponsorship.
 
 13:15 Recent updates in libraries that may be of interest to be moved to IBPSA (tentatively 10 to 15 min each)
  * Control Description Language (https://simulationresearch.lbl.gov/modelica/releases/v10.0.0/help/Buildings_Controls_OBC_CDL.html and ASHRAE Standard 223P https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes )
