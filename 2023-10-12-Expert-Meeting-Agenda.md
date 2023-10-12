@@ -1,5 +1,5 @@
-Draft Agenda
-============
+Agenda
+======
 
 Date: October 12, 2023
 
