@@ -77,7 +77,7 @@ Summary of discussion: CDL will be incorporated into IBPSA library, attention sh
    * APPROVED
      * enthalpy and energy recovery wheel
      * validation of models
-     * more tutorials
+     * CDL integration
      * preconfigured controls
    * NEED MORE DISCUSSION
      * thermal storage
