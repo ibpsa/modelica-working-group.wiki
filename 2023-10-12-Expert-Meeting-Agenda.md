@@ -74,13 +74,16 @@ META sponsored 5000 $ for the project maintenance and student scholarships.
 Summary of discussion: CDL will be incorporated into IBPSA library, attention should be given to code duplication of existing control models.
 
  * Discussions about others and future development, such as
-   * thermal storage
-   * better dynamic ground coupling of long (uninsulated) district pipes
-   * CHP and organic Rankine cycle
-   * more geothermal (horizontal loop, slinky loop, others)
-   * enthalpy and energy recovery wheel
-   * validation of models
-   * more tutorials
-   * preconfigured controls
+   * APPROVED
+     * enthalpy and energy recovery wheel
+     * validation of models
+     * more tutorials
+     * preconfigured controls
+   * NEED MORE DISCUSSION
+     * thermal storage
+     * better dynamic ground coupling of long (uninsulated) district pipes
+     * CHP and organic Rankine cycle
+     * more geothermal (horizontal loop, slinky loop, others)
+
  
 
