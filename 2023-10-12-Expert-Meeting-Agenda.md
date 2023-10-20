@@ -86,4 +86,47 @@ Summary of discussion: CDL will be incorporated into IBPSA library, attention sh
      * more geothermal (horizontal loop, slinky loop, others)
 
  
+OpenSCALING project (Lenord Oliver and Martin Otter)
 
+Scaling of Modelica across disciplines for large models and long simulation.
+Highly flexible precompiled models.
+UQ for large systems, carrying it from Modelica to SSP.
+Built-in simulation for AI support.
+
+Streamline standards from Modelica to eFMI, FMI and SSP.
+Represent physics-enhanced Neural ODEs (PeNODEs).
+Resource aware functions - based on hardware, can act as MPC or simpler implementation, supported all through eFMI. [visionary requirement]
+
+Providing large examples would be a very important contribution.
+
+Proposal from Oliver Lenord
+have a series of session to have IBPSA MWG as a stakeholder to raise requirements
+what are pain point in libraries and tools
+set up repository with examples 
+have updates 1/2 year
+
+Kick-off meeting in November.
+If interested in an advisory board work with Oliver Lenord to issue NDA contract.
+
+Requirements
+data source
+large models (compilation, simulation, optimization, UQ)
+provide library of models
+computationally expensive ones
+numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
+
+OpenModelica usability on existing libraries.
+
+Increase community effort to raise issues. 
+FMU 2.0 support working on polishing. FMU 3.0 will require full time employee 2-3 years. Try to add OpenModelica support into Modelica related proposals.  
+
+OpenModelica will create a regression testing framework for MSL. It will be extended to Modelica Association endorsed open source libraries. Possibility for IBPSA and related libraries to have external regression testing.
+
+Continuous integration pipeline for Modelica libraries (Fabian Wuellhorst, Michael Wetter). 
+Easy Python tool setup by Fabian to setup CI testing. Continue discussion online while waiting for solution proposed by OM
+
+Publications. 
+Send them to Ettore (ezanetti@lbl.gov) for publication on the website.
+* Text for acknowledgements section (https://github.com/ibpsa/modelica-working-group/wiki/Acknowledgement)
+* Process to submit to https://ibpsa.github.io/modelica-working-group/publications.html
+* Plans for future joint papers to be discussed online
