@@ -1,4 +1,4 @@
-Agenda
+Agenda and Minutes
 ======
 
 Date: October 12, 2023
