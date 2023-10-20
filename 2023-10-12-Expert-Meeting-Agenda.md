@@ -56,9 +56,12 @@ This meeting is in-person only.
 Minutes
 ======
 13:00 Introduction of participants (all, 15 min)
-| David Blum, LBNL. 
-| Dre Helmns, Harvey Mud College. 
-| Alessandro Maccarini, Allborg university. 
+| David Blum, LBNL
+
+| Dre Helmns, Harvey Mud College  
+
+| Alessandro Maccarini, Allborg university 
+
 | Laura Maier, RTWH-Aachen. 
 | Michael Wetter. LBNL. 
 | Ettore Zanetti, LBNL. 
