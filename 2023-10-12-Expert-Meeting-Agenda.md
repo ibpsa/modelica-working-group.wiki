@@ -57,23 +57,23 @@ Minutes
 ======
 13:00 Introduction of participants (all, 15 min). 
 
-| David Blum, LBNL  
-| Dre Helmns, Harvey Mud College
-| Alessandro Maccarini, Allborg university  
-| Laura Maier, RTWH-Aachen  
-| Michael Wetter. LBNL  
-| Ettore Zanetti, LBNL  
-| Fabian Wullhorst, RWTH-Aachen
-| Jelger Jansen, Ku Leuven
-| Matthias Van Hove, DTU
-| Konstantin Filonenko, DTU
-| Filip Jorissen, BuiltTwins
-| Rossella Alesci, Politenico di Milano
-| Davide Fop, Politecnico di Torino
-| Dirk Zimmer, DLR
-| Francesco Casella, Politecnico di Milano
-| Mariano Alejandro, LTX
-| Oliver Lenord, Bosch
+| David Blum, LBNL.  
+| Dre Helmns, Harvey Mud College. 
+| Alessandro Maccarini, Allborg university.  
+| Laura Maier, RTWH-Aachen.  
+| Michael Wetter. LBNL.  
+| Ettore Zanetti, LBNL. 
+| Fabian Wullhorst, RWTH-Aachen. 
+| Jelger Jansen, Ku Leuven. 
+| Matthias Van Hove, DTU. 
+| Konstantin Filonenko, DTU. 
+| Filip Jorissen, BuiltTwins. 
+| Rossella Alesci, Politenico di Milano. 
+| Davide Fop, Politecnico di Torino. 
+| Dirk Zimmer, DLR. 
+| Francesco Casella, Politecnico di Milano. 
+| Mariano Alejandro, LTX. 
+| Oliver Lenord, Bosch. 
 
  * Project sponsorship.  
 META sponsored 5000 $ for the project maintenance and student scholarships.
