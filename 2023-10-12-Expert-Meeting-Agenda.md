@@ -55,13 +55,11 @@ This meeting is in-person only.
 
 Minutes
 ======
-13:00 Introduction of participants (all, 15 min)
+13:00 Introduction of participants (all, 15 min). 
+
 | David Blum, LBNL
-
 | Dre Helmns, Harvey Mud College  
-
 | Alessandro Maccarini, Allborg university 
-
 | Laura Maier, RTWH-Aachen. 
 | Michael Wetter. LBNL. 
 | Ettore Zanetti, LBNL. 
@@ -77,11 +75,21 @@ Minutes
 | Mariano Alejandro, LTX
 | Oliver Lenord, Bosch
 
- * Project sponsorship.
+ * Project sponsorship.  
 META sponsored 5000 $ for the project maintenance and student scholarships.
+
  * Presentation on Control Description Language (https://simulationresearch.lbl.gov/modelica/releases/v10.0.0/help/Buildings_Controls_OBC_CDL.html and ASHRAE Standard 223P https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes ). 
 
 Summary of discussion: CDL will be incorporated into IBPSA library, attention should be given to code duplication of existing control models.
 
+ * Discussions about others and future development, such as
+   * thermal storage
+   * better dynamic ground coupling of long (uninsulated) district pipes
+   * CHP and organic Rankine cycle
+   * more geothermal (horizontal loop, slinky loop, others)
+   * enthalpy and energy recovery wheel
+   * validation of models
+   * more tutorials
+   * preconfigured controls
  
 
