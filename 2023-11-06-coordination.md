@@ -22,11 +22,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Website, Doodle new meetings, Google Form)
-
-Modelica working group expert meeting Modelica conference 2023
-
-Modelica Conference Trainings Workshop
+Miscellanous (Doodle new meetings)
 
 ATES model (Alessandro Maccarini)
 
@@ -55,45 +51,6 @@ Participants
 
 Minutes
 =======
-
-
-
-Website
---------------
-Modelica Working Group website soon to be online.
-If anyone wants to develop a new image for the landing page reach out to Ettore.
-Check if you are included among the participants, if not fill the Google Form and Ettore will add you.
-If you have a publication or an application abstract that you want to add reach out to Ettore to add it. 
-
-
-Expert meeting at Modelica conference 2023
---------------
-Possible idea for social event on Wednesday night (last day of the conference), open to modelica working group/BOPTEST people
-New Proposal program for the workshop: 
-Thursday the 12th of October 
-BOPTEST meeting from 9 a.m. to 11:30 a.m. 
-Lab Tour 11:30 a.m. 12:30 p.m. 
-Lunch 12:30 p.m. – 1:30 p.m. 
-IBPSA Modelica Working group meeting 1:30 p.m. to 4/5 p.m.  
-
-Ettore sent google form asking
--Number of partecipants (for Wed and Thu)
--Need for parking (for Thu)
--Leaving time (on Thu,mainly for BOTPEST meeting) 
-
-
-Modelica Conference Trainings Workshop
---------------------------------------
-
-Michael proposed to make only one Modelica library workshop around IBPSA (instead of one for each library). The potential layout could be as follows: 
-- IBPSA current uses in research and industry. 
-- Simple examples using IBPSA Modelica models (It will be done using OpenModelica), (Filip has documentation to share)
-https://github.com/open-ideas/__CrashCourse__/blob/master/Exercises/Exercise%202/Latex/Exercise2.pdf, Volunteers to update the documentation and add intermediate models can reach out to Ettore or Michael (Dre volunteered so far and also they could be the lead in conducting the training part of the workshop). Furthermore, there should be a representative for each library and someone from Open Modelica.
-- End of training the different Modelica libraries can be introduced, each with an feature highlight 
-
-Michael made application (Fabian confirmed spot, formal confirmation will arrive in mid August)
-
-
 
 
 
@@ -145,12 +102,33 @@ OCT has been updated and it is a work in progress.
 
 New action items
 ================
+Open discussion points from in person meeting in Aachen:  
 
-IBPSA modelica working group landing page (new image, participants)
+New models to be developed/integrate:
+ * Discussions about others and future development, such as
+   * APPROVED
+     * enthalpy and energy recovery wheel
+     * validation of models
+     * CDL integration
+     * preconfigured controls
+   * NEED MORE DISCUSSION
+     * thermal storage
+     * better dynamic ground coupling of long (uninsulated) district pipes
+     * CHP and organic Rankine cycle
+     * more geothermal (horizontal loop, slinky loop, others)
+
+OpenSCALING project:  
+Kick-off meeting in November.
+If interested in an advisory board work with Oliver Lenord to issue NDA contract.
+Come up with requirements:  
+data source
+large models (compilation, simulation, optimization, UQ)
+provide library of models
+computationally expensive ones
+numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
 
 Previous action items
 =====================
-Expert meeting: Confirmed Thursday Morning
 
 
 
