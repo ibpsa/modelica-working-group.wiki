@@ -1,4 +1,4 @@
-Agenda and Minutes
+Agenda 
 ======
 
 Date: October 12, 2023
@@ -51,3 +51,9 @@ This meeting is in-person only.
 * Plans for future joint papers
 
 16:00 Adjourn
+
+
+Minutes
+======
+13:00 Introduction of participants (all, 15 min)
+ * Project sponsorship.
