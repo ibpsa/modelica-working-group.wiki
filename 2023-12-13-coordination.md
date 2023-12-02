@@ -22,7 +22,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Doodle poll Jan meeting)
+Miscellanous (Doodle January meetings)
 
 ATES model (Alessandro Maccarini)
 
@@ -34,7 +34,9 @@ Modular heat pump (Fabian Wüllhorst)
 
 New state selection (Michael Wetter)
 
+Integration of new models into the library
 
+OpenSCALING project updates
 
 
 
@@ -57,7 +59,7 @@ Minutes
 ATES model
 ----------
 
-Update from Alessandro: currently working on the development of a two-well ATES model, which consists of a warm and cold well. Circulation pumps are included in the model, which exposes input connectors for controlling the water flow rate. Moreover, a multiplier is used to scale up the capacity of the aquifer, accounting for multiple warm and cold wells.
+Model was merged
 
 
 ISO 13790 models
@@ -69,11 +71,12 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1627
 Alessandro Updates : BESTEST results have been updated. Still working on the Python file that generates the plots automatically (I have been in touch with Jianjun)
 
 
+Prioritizing work on ATES. Only update is implementing the g faction as function of sun direction. Probably after Christmas. Michael says to control previous reduce order model based on EN. 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-One pull request ready. Still have an issue with time shift in validation data (hopefully done by end of the week)
+One pull request ready. Paper presented. No updates since pull request comments, work in progress.
 
 
 
@@ -82,7 +85,7 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Casper did final review, going to meet with Fabian on Thursday. Discussion regarding package structure. Michael, suggested to use Move class script
+Discussion about signal bus used only for outputs. It will be kept as is and not removed.
 
 
 New state selection
@@ -95,14 +98,8 @@ Michael work on model initialization? Difference of pressure instead of absolute
 OCT has been updated and it is a work in progress.
 
 
-
-
-
-
-
-New action items
-================
-Open discussion points from in person meeting in Aachen:  
+Integration of new models into the library
+-------------------
 
 New models to be developed/integrate:
  * Discussions about others and future development, such as
@@ -117,7 +114,8 @@ New models to be developed/integrate:
      * CHP and organic Rankine cycle
      * more geothermal (horizontal loop, slinky loop, others)
 
-OpenSCALING project:  
+OpenSCALING project updates
+-------------------
 Kick-off meeting in November.
 If interested in an advisory board work with Oliver Lenord to issue NDA contract.
 Come up with requirements:  
@@ -126,6 +124,14 @@ large models (compilation, simulation, optimization, UQ)
 provide library of models
 computationally expensive ones
 numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
+
+New action items
+================
+ 
+
+
+
+
 
 Previous action items
 =====================
