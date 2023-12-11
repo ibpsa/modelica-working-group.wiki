@@ -24,6 +24,8 @@ Agenda
 
 Miscellanous (Doodle January meetings)
 
+Presentation (Solar thermal Jelger Jansen)
+
 ATES model (Alessandro Maccarini)
 
 ISO 13790 models (Alessandro Maccarini)
