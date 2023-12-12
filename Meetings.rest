@@ -11,6 +11,8 @@ Expert Meeting and Tutorials
 Coordination meetings
 =====================
 
+* `Coordination Meeting - December 13, 2023 <2023-12-13-coordination>`_
+
 * `Coordination Meeting - November 06, 2023 <2023-07-11-coordination>`_
 
 * `Coordination Meeting - August 22, 2023 <2023-07-11-coordination>`_
