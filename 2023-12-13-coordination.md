@@ -87,8 +87,6 @@ Modular heat pump
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1628.
 
-Discussion about signal bus used only for outputs. It will be kept as is and not removed.
-
 
 New state selection
 -------------------
