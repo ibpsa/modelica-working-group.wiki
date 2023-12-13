@@ -61,19 +61,12 @@ Minutes
 ATES model
 ----------
 
-Model was merged
-
+Alessandro is currently working on validation against measurements (paper under preparation). Also exploring the need of adding vertical heat conduction between the aquifer and the top and bottom ground layers.
 
 ISO 13790 models
 ------------------------------
 
-Models are now merged:
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
-
-Alessandro Updates : BESTEST results have been updated. Still working on the Python file that generates the plots automatically (I have been in touch with Jianjun)
-
-
-Prioritizing work on ATES. Only update is implementing the g faction as function of sun direction. Probably after Christmas. Michael says to control previous reduce order model based on EN. 
+Alessandro expects to have time to work on the new BESTEST validations in Feb/Mar next year.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
