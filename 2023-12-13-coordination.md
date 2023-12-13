@@ -103,7 +103,7 @@ New models to be developed/integrate:
      * preconfigured controls
    * NEED MORE DISCUSSION
      * thermal storage
-     * better dynamic ground coupling of long (uninsulated) district pipes
+     * better dynamic ground coupling of long district pipes
      * CHP and organic Rankine cycle
      * more geothermal (horizontal loop, slinky loop, others)
 
