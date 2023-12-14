@@ -46,8 +46,14 @@ Participants
 
 
 
+| Casper Fu, LBNL
+| Dre Helmns, Harvey Mudd College
+| Ettore Zanetti, LBNL
+| Filip Jorissen, BuilTwins
+| Jelger Jansen, KU Leuven
+| Massimo Cimmino, Polytechnic Montreal
 | Michael Wetter, LBNL
-
+| Laura Maier, RTWH Aachen
 
 Minutes
 =======
