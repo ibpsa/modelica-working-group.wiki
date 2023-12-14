@@ -50,12 +50,22 @@ Participants
 
 
 
+| Casper Fu, LBNL
+| Dre Helmns, Harvey Mudd College
+| Ettore Zanetti, LBNL
+| Filip Jorissen, BuilTwins
+| Jelger Jansen, KU Leuven
+| Massimo Cimmino, Polytechnic Montreal
 | Michael Wetter, LBNL
+| Laura Maier, RTWH Aachen
 
 
 Minutes
 =======
 
+Jelger solat thermal model presentation
+----------
+Jelger presented an analysis on the Buildings solar thermal models within the Modelica libraries. He pointed out a bug that was addressed in issue [#Buildings3597](https://github.com/lbl-srg/modelica-buildings/issues/3597) and further modifications (i.e. updating records), that can be found in issue [#Buildings3604](https://github.com/lbl-srg/modelica-buildings/issues/3604) and are explained in the presentation shared in this month meeting on this repository.
 
 
 ATES model
@@ -71,15 +81,13 @@ Alessandro expects to have time to work on the new BESTEST validations in Feb/Ma
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-One pull request ready. Paper presented. No updates since pull request comments, work in progress.
-
+Laura is addressing review's comments, especially related to style for the documentation. One good example is the documentation of the [movers](https://build.openmodelica.org/Documentation/IBPSA.Fluid.Movers.UsersGuide.html).
 
 
 Modular heat pump
 -----------------
 
-https://github.com/ibpsa/modelica-ibpsa/pull/1628.
-
+Very close to being finished, just minor iterations. Expected to be done by the end of the year.
 
 New state selection
 -------------------
@@ -97,15 +105,15 @@ Integration of new models into the library
 New models to be developed/integrate:
  * Discussions about others and future development, such as
    * APPROVED
-     * enthalpy and energy recovery wheel
-     * validation of models
-     * CDL integration
-     * preconfigured controls
+     * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
+     * validation of models (No updates)
+     * CDL integration (No updates)
+     * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
-     * thermal storage
-     * better dynamic ground coupling of long district pipes
-     * CHP and organic Rankine cycle
-     * more geothermal (horizontal loop, slinky loop, others)
+     * thermal storage (No updates)
+     * better dynamic ground coupling of long district pipes (Ettore is working on a PR for buildings library, almost ready for review)
+     * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
+     * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
 
 OpenSCALING project updates
 -------------------
