@@ -22,7 +22,9 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Doodle new meetings)
+Miscellanous 
+
+Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
 
 ATES model (Alessandro Maccarini)
 
@@ -34,7 +36,11 @@ Modular heat pump (Fabian Wüllhorst)
 
 New state selection (Michael Wetter)
 
+Solar thermal model (Jelger Jansen)
 
+Integration of new models into the library
+
+OpenSCALING project updates
 
 
 
@@ -49,6 +55,7 @@ Participants
 | Michael Wetter, LBNL
 
 
+
 Minutes
 =======
 
@@ -57,33 +64,23 @@ Minutes
 ATES model
 ----------
 
-Update from Alessandro: currently working on the development of a two-well ATES model, which consists of a warm and cold well. Circulation pumps are included in the model, which exposes input connectors for controlling the water flow rate. Moreover, a multiplier is used to scale up the capacity of the aquifer, accounting for multiple warm and cold wells.
-
+Alessandro is currently working on validation against measurements (paper under preparation). Also exploring the need of adding vertical heat conduction between the aquifer and the top and bottom ground layers.
 
 ISO 13790 models
 ------------------------------
 
-Models are now merged:
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
-
-Alessandro Updates : BESTEST results have been updated. Still working on the Python file that generates the plots automatically (I have been in touch with Jianjun)
-
-
+Alessandro expects to have time to work on the new BESTEST validations in Feb/Mar next year.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-One pull request ready. Still have an issue with time shift in validation data (hopefully done by end of the week)
-
+Laura is addressing review's comments, especially related to style for the documentation. One good example is the documentation of the [movers](https://build.openmodelica.org/Documentation/IBPSA.Fluid.Movers.UsersGuide.html).
 
 
 Modular heat pump
 -----------------
 
-https://github.com/ibpsa/modelica-ibpsa/pull/1628.
-
-Casper did final review, going to meet with Fabian on Thursday. Discussion regarding package structure. Michael, suggested to use Move class script
-
+Very close to being finished, just minor iterations. Expected to be done by the end of the year.
 
 New state selection
 -------------------
@@ -96,28 +93,28 @@ OCT has been updated and it is a work in progress.
 
 
 
+Solar Thermal Model
+-------------------
 
 
-
-
-New action items
-================
-Open discussion points from in person meeting in Aachen:  
+Integration of new models into the library
+-------------------
 
 New models to be developed/integrate:
  * Discussions about others and future development, such as
    * APPROVED
-     * enthalpy and energy recovery wheel
-     * validation of models
-     * CDL integration
-     * preconfigured controls
+     * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
+     * validation of models (No updates)
+     * CDL integration (No updates)
+     * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
-     * thermal storage
-     * better dynamic ground coupling of long (uninsulated) district pipes
-     * CHP and organic Rankine cycle
-     * more geothermal (horizontal loop, slinky loop, others)
+     * thermal storage (No updates)
+     * better dynamic ground coupling of long district pipes (Ettore is working on a PR for buildings library, almost ready for review)
+     * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
+     * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
 
-OpenSCALING project:  
+OpenSCALING project updates
+-------------------
 Kick-off meeting in November.
 If interested in an advisory board work with Oliver Lenord to issue NDA contract.
 Come up with requirements:  
@@ -126,6 +123,14 @@ large models (compilation, simulation, optimization, UQ)
 provide library of models
 computationally expensive ones
 numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
+
+New action items
+================
+ 
+
+
+
+
 
 Previous action items
 =====================
