@@ -1,6 +1,8 @@
 IBPSA Modelica Working Group
 ============================
 
+**Meeting will be rescheduled due to medical issue.**
+
 Date: January 22, 2024, 8:00 - 9:00 Pacific Times.
 
 The purpose of this meeting is to coordinate the
