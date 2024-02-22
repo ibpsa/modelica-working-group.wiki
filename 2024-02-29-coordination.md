@@ -1,10 +1,12 @@
 IBPSA Modelica Working Group
 ============================
 
-Date: November 6, 2023, 8:00 - 9:00 Pacific Times.
+Date: February 29, 2024, 8:00 - 9:00 Pacific Times.
 
 The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
+
+
 
 
 Meeting information
@@ -22,7 +24,9 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Doodle new meetings)
+Miscellanous (--)
+
+Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
 
 ATES model (Alessandro Maccarini)
 
@@ -34,7 +38,11 @@ Modular heat pump (Fabian Wüllhorst)
 
 New state selection (Michael Wetter)
 
+Solar thermal model (Jelger Jansen)
 
+Integration of new models into the library
+
+OpenSCALING project updates
 
 
 
@@ -46,44 +54,47 @@ Participants
 
 
 
+| Casper Fu, LBNL
 | Michael Wetter, LBNL
+| Ettore Zanetti, LBNL
+
+
+
 
 
 Minutes
 =======
 
 
-
 ATES model
 ----------
 
-Update from Alessandro: currently working on the development of a two-well ATES model, which consists of a warm and cold well. Circulation pumps are included in the model, which exposes input connectors for controlling the water flow rate. Moreover, a multiplier is used to scale up the capacity of the aquifer, accounting for multiple warm and cold wells.
-
+Alessandro is currently working on validation against measurements, colleagues working on detailed fidelity models (couple of months).
 
 ISO 13790 models
 ------------------------------
-
-Models are now merged:
-https://github.com/ibpsa/modelica-ibpsa/pull/1627
-
-Alessandro Updates : BESTEST results have been updated. Still working on the Python file that generates the plots automatically (I have been in touch with Jianjun)
-
+Alessandro presentation:
+-	5R1C model easy to parametrize, simpler with respect to existing reduced order model in the library (German standard 7R2C)
+-	Model passes all heating BESTEST (960 multizone not tested), and almost passes all cooling bestest (apart from 3)
+-	Next steps: integrate new Bestest, python scrypt to automatically run BESTEST in the IBPSA library (models are already in IBPSA and Buildings)
+-	There is a version of the model for the with air volumes for ventilation 
+-	Add ISO1379 into reduced order and create subpackage VDI60007. Michael Added issue on IBPSA GitHub. Rename models in Equivalent temperature (currently VDI60007 and VDI60007with window, to withwindow and withoutwindow).
 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-One pull request ready. Still have an issue with time shift in validation data (hopefully done by end of the week)
-
+Laura is addressing review's comments, especially related to style for the documentation. One good example is the documentation of the [movers](https://build.openmodelica.org/Documentation/IBPSA.Fluid.Movers.UsersGuide.html).
 
 
 Modular heat pump
 -----------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1628.
-
-Casper did final review, going to meet with Fabian on Thursday. Discussion regarding package structure. Michael, suggested to use Move class script
-
+Discussion between Fabian and Antoine:
+-	Control compressor speed vs setpoint temperature. For now model merged with compressor speed control, to be added later on module to switch from compressor to setpoint temperature.
+-	Nominal performance a bit hard to add if both heating and cooling are present. Fabian will address them.
+-	Model not ready to use to represent part load performance.
+-	Antoine: To discuss with Michael on how to make the heat pump model ready.
+One test model has issues translating with openModelica due to Movers formulation (wrong sizing evaluation), problem on openModelica side, to be added to exclusion list
 
 New state selection
 -------------------
@@ -96,28 +107,32 @@ OCT has been updated and it is a work in progress.
 
 
 
+Solar Thermal Model
+-------------------
+Pull request created and ready to be reviewed.  After pull request is reviewed, new things Jelger would like to add:
+-	Wants to add parallel and series of modules
+-	Improve incidence angle modifier function (now 0-60, but datasheets 0-90)
+There are two pull requests, one to be removed. Michael will look into reviewing the PR.
 
 
-
-
-New action items
-================
-Open discussion points from in person meeting in Aachen:  
+Integration of new models into the library
+-------------------
 
 New models to be developed/integrate:
  * Discussions about others and future development, such as
    * APPROVED
-     * enthalpy and energy recovery wheel
-     * validation of models
-     * CDL integration
-     * preconfigured controls
+     * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
+     * validation of models (No updates)
+     * CDL integration (No updates)
+     * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
-     * thermal storage
-     * better dynamic ground coupling of long (uninsulated) district pipes
-     * CHP and organic Rankine cycle
-     * more geothermal (horizontal loop, slinky loop, others)
+     * thermal storage (No updates)
+     * better dynamic ground coupling of long district pipes (Ettore is working on a PR for buildings library, almost ready for review)
+     * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
+     * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
 
-OpenSCALING project:  
+OpenSCALING project updates
+-------------------
 Kick-off meeting in November.
 If interested in an advisory board work with Oliver Lenord to issue NDA contract.
 Come up with requirements:  
@@ -126,6 +141,14 @@ large models (compilation, simulation, optimization, UQ)
 provide library of models
 computationally expensive ones
 numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
+
+New action items
+================
+
+
+
+
+
 
 Previous action items
 =====================
