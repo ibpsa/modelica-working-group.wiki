@@ -54,24 +54,38 @@ Participants
 
 
 
+| Casper Fu, LBNL
+| Dre Helmns, Harvey Mudd College
+| Ettore Zanetti, LBNL
+| Filip Jorissen, BuilTwins
+| Jelger Jansen, KU Leuven
 | Michael Wetter, LBNL
+| Alessandro Maccarini, Allborg university
+| Fabian Wüllhorst, RWTH-Aachen
+| Antoine Gautier, Solamen
 
 
 
 Minutes
 =======
-
+Miscellanous: No expert meeting at American Modelica conference, not enough people will be able to make it.
+Probably first in person meeting will be at BS2025
 
 
 ATES model
 ----------
 
-Alessandro is currently working on validation against measurements (paper under preparation). Also exploring the need of adding vertical heat conduction between the aquifer and the top and bottom ground layers.
+Alessandro is currently working on validation against measurements, colleagues working on detailed fidelity models (couple of months).
 
 ISO 13790 models
 ------------------------------
+Alessandro presentation:
+-	5R1C model easy to parametrize, simpler with respect to existing reduced order model in the library (German standard 7R2C)
+-	Model passes all heating BESTEST (960 multizone not tested), and almost passes all cooling bestest (apart from 3)
+-	Next steps: integrate new Bestest, python scrypt to automatically run BESTEST in the IBPSA library (models are already in IBPSA and Buildings)
+-	There is a version of the model for the with air volumes for ventilation 
+-	Add ISO1379 into reduced order and create subpackage VDI60007. Michael Added issue on IBPSA GitHub. Rename models in Equivalent temperature (currently VDI60007 and VDI60007with window, to withwindow and withoutwindow).
 
-Alessandro expects to have time to work on the new BESTEST validations in Feb/Mar next year.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -81,8 +95,12 @@ Laura is addressing review's comments, especially related to style for the docum
 
 Modular heat pump
 -----------------
-
-Very close to being finished, just minor iterations. Expected to be done by the end of the year.
+Discussion between Fabian and Antoine:
+-	Control compressor speed vs setpoint temperature. For now model merged with compressor speed control, to be added later on module to switch from compressor to setpoint temperature.
+-	Nominal performance a bit hard to add if both heating and cooling are present. Fabian will address them.
+-	Model not ready to use to represent part load performance.
+-	Antoine: To discuss with Michael on how to make the heat pump model ready.
+One test model has issues translating with openModelica due to Movers formulation (wrong sizing evaluation), problem on openModelica side, to be added to exclusion list
 
 New state selection
 -------------------
@@ -97,6 +115,10 @@ OCT has been updated and it is a work in progress.
 
 Solar Thermal Model
 -------------------
+Pull request created and ready to be reviewed.  After pull request is reviewed, new things Jelger would like to add:
+-	Wants to add parallel and series of modules
+-	Improve incidence angle modifier function (now 0-60, but datasheets 0-90)
+There are two pull requests, one to be removed. Michael will look into reviewing the PR.
 
 
 Integration of new models into the library
@@ -128,7 +150,7 @@ numerically problematic ones (see also https://ibpsa.github.io/modelica-challeng
 
 New action items
 ================
- 
+
 
 
 
