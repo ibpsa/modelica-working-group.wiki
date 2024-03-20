@@ -55,9 +55,7 @@ Participants
 
 
 | Casper Fu, LBNL. 
- 
 | Michael Wetter, LBNL. 
-
 | Ettore Zanetti, LBNL. 
 
 
