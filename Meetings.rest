@@ -1,15 +1,15 @@
 Expert Meeting and Tutorials
 ============================
 
-* `Tutorial Modelica Conference Aachen - October 9, 2023 <2023-10-09-Tutorial-Aachen>`_
-   Registration via conference registration system. This meeting is in-person only.
-
-* `Expert Meeting Aachen - October 12, 2023 <2023-10-12-Expert-Meeting-Agenda>`_
-   Registration is open until 30th of September via the conference web site: https://2023.international.conference.modelica.org/.
-   This meeting is in-person only.
 
 Coordination meetings
 =====================
+* `Coordination Meeting - June 10, 2024 <2024-06-10-coordination>`_
+
+* `Coordination Meeting - May 15, 2024 <2024-05-15-coordination>`_
+
+* `Coordination Meeting - April 9, 2024 <2024-04-09-coordination>`_
+
 * `Coordination Meeting - February 29, 2024 <2024-02-29-coordination>`_
 
 * `Coordination Meeting - February 5, 2024 <2024-02-05-coordination>`_
