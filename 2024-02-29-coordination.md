@@ -54,10 +54,15 @@ Participants
 
 
 
-| Casper Fu, LBNL
-
+| Alessandro Maccarini, Aalborg University
+| Fabian Wuellhorst, RWTH Aachen
+| Dre Helms, Harvey Mudd College
+| Filip Jorissen, Builtwins
+| Jelger Jansen, KU Leuven
+| Louis Hermans, KU Leuven
+| Lucas Verleyen, KU Leuven
 | Michael Wetter, LBNL
-
+| Casper Fu, LBNL
 | Ettore Zanetti, LBNL
 
 
@@ -73,32 +78,22 @@ Minutes
 ATES model
 ----------
 
-Alessandro is currently working on validation against measurements, colleagues working on detailed fidelity models (couple of months).
+Alessandro is currently working on validation against measurements, colleagues working on detailed fidelity models, should have data in April.
 
 ISO 13790 models
 ------------------------------
-Alessandro presentation:
--	5R1C model easy to parametrize, simpler with respect to existing reduced order model in the library (German standard 7R2C)
--	Model passes all heating BESTEST (960 multizone not tested), and almost passes all cooling bestest (apart from 3)
--	Next steps: integrate new Bestest, python scrypt to automatically run BESTEST in the IBPSA library (models are already in IBPSA and Buildings)
--	There is a version of the model for the with air volumes for ventilation 
--	Add ISO1379 into reduced order and create subpackage VDI60007. Michael Added issue on IBPSA GitHub. Rename models in Equivalent temperature (currently VDI60007 and VDI60007with window, to withwindow and withoutwindow).
+Alessandro can start continuing working on the validation script after 3/11/24.
 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-Laura is addressing review's comments, especially related to style for the documentation. One good example is the documentation of the [movers](https://build.openmodelica.org/Documentation/IBPSA.Fluid.Movers.UsersGuide.html).
+No update.
 
 
 Modular heat pump
 -----------------
-Discussion between Fabian and Antoine:
--	Control compressor speed vs setpoint temperature. For now model merged with compressor speed control, to be added later on module to switch from compressor to setpoint temperature.
--	Nominal performance a bit hard to add if both heating and cooling are present. Fabian will address them.
--	Model not ready to use to represent part load performance.
--	Antoine: To discuss with Michael on how to make the heat pump model ready.
-One test model has issues translating with openModelica due to Movers formulation (wrong sizing evaluation), problem on openModelica side, to be added to exclusion list
+Fabian implemented changes requested by Antoine. Antoine will take a look. Casper to review PR again Open Modelica last nightly build.
 
 New state selection
 -------------------
@@ -113,10 +108,11 @@ OCT has been updated and it is a work in progress.
 
 Solar Thermal Model
 -------------------
-Pull request created and ready to be reviewed.  After pull request is reviewed, new things Jelger would like to add:
--	Wants to add parallel and series of modules
--	Improve incidence angle modifier function (now 0-60, but datasheets 0-90)
-There are two pull requests, one to be removed. Michael will look into reviewing the PR.
+First PR merged by Michael. Now new changes will be added:
+New changes: 
+-	Parallel and series at the same time (implemented and needs review)
+-	IAM Improve incidence angle modifier function (now 0-60, but datasheets 0-90), check [issue3604](https://github.com/lbl-srg/modelica-buildings/issues/3604) for plots. Jelger wants to switch to a cubic spline interpolation but Users have to be careful  on setting the points (at least 3 points) one close to 0 one close to 90. Michael and Filip suggest to add assertion and user warning.
+
 
 
 Integration of new models into the library
@@ -131,7 +127,7 @@ New models to be developed/integrate:
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
      * thermal storage (No updates)
-     * better dynamic ground coupling of long district pipes (Ettore is working on a PR for buildings library, almost ready for review)
+     * better dynamic ground coupling of long district pipes (PR merged into Buildings, to be moved to IBPSA)
      * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
      * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
 
