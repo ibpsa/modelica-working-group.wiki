@@ -55,8 +55,13 @@ Participants
 
 
 | Michael Wetter, LBNL
-| Casper Fu, LBNL
+| H. Casper Fu, LBNL
 | Ettore Zanetti, LBNL
+| Louis Hermans, KU leuven
+| Alessandro Maccarini, Aalbord University
+| Fabian Wuellhorst, RTWH Aachen
+| Filip Jorissen, Builtwins
+
 
 
 
@@ -66,27 +71,30 @@ Participants
 
 Minutes
 =======
+- Discussion on radiator model that assumes constant fraction for radiation and convection. This is not the case at lower temperatures (issue with retrofits where heat pumps are used). Fabian may take a look at possible improvements on the model to address this issue.
+- Discussion on weekly schedule format, Drop boilerplate header `double tabn(x,x)`. Filip to work on implementation.
 
 
 ATES model
 ----------
 
-Alessandro is currently working on validation against measurements, colleagues working on detailed fidelity models, should have data in April.
+Send email to colleagues to check if they can have detailed simulations results for validation.
 
 ISO 13790 models
 ------------------------------
-Alessandro can start continuing working on the validation script after 3/11/24.
-
+Alessandro Met with Jianjun. Could not test script on Alessandro's computer due to a timeout issue. Alessandro is updating the testing script to avoid the this time out issue and testing with Buildings library ISO model.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-No update.
+Laura should be able to finish up the pull request this month.
 
 
 Modular heat pump
 -----------------
-Fabian implemented changes requested by Antoine. Antoine will take a look. Casper to review PR again Open Modelica last nightly build.
+Fabian implemented changes proposed by Antoine. Antoine will re-check changes.
+Open Modelica issue was with parameters in records that was due to OpenModelica not handling those correctly. For now to be put on exclude list.
+
 
 New state selection
 -------------------
