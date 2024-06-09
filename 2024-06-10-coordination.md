@@ -9,6 +9,17 @@ Modelica IBPSA Working Group.
 
 
 
+IBPSA Modelica Working Group
+============================
+
+Date: May 15, 2024, 7:00 - 8:00 Pacific Times.
+
+The purpose of this meeting is to coordinate the
+Modelica IBPSA Working Group.
+
+
+
+
 Meeting information
 -------------------
 
@@ -51,6 +62,7 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
 Participants
 ============
+
 
 
 
@@ -141,6 +153,10 @@ New action items
 
 Previous action items
 =====================
+
+
+
+
 
 
 
