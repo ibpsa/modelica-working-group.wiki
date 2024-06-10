@@ -127,6 +127,7 @@ New models to be developed/integrate:
      * CDL integration (No updates)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
+     * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812)
      * thermal storage (No updates)
      * better dynamic ground coupling of long district pipes (PR merged into Buildings, to be moved to IBPSA)
      * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
