@@ -37,6 +37,8 @@ Agenda
 
 Miscellanous (--)
 
+Building Simulation 2025 abstract
+
 Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
 
 ATES model (Alessandro Maccarini)
@@ -79,6 +81,13 @@ Participants
 Minutes
 =======
 
+Building Simulation 2025 abstract
+---------------------------------
+
+Suggest either
+- Update on Modelica IBPSA Library development from committee (focus on electrical package, HP, reduced order model, ground coupling, zoned borefields(?), CDL(?))
+- Heat pump modeling with Modelica IBPSA and derivative libraries
+- Geothermal modeling with Modelica IBPSA and derivative libraries
 
 ATES model
 ----------
