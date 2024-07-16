@@ -54,19 +54,9 @@ Participants
 ============
 
 
-
-| Filip Jorissen, Builtwins
-| Jelger Jansen, KU leuven
-| Louis Hermans, KU leuven
-| Lucas Verleyen, KU leuven
-| Alessandro Maccarini, Aalborg University
-| Fabian Wuellhorst, RTWH Aachen
-| Lucas Verleyen, KU Leuven
-| Massimo Cimmino, Polytechnique Montreal
 | Michael Wetter, LBNL
 | Casper Fu, LBNL
 | Ettore Zanetti, LBNL
-| Dre Helmns, Harvey Mudd College
 
 
 
