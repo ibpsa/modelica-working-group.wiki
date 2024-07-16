@@ -1,9 +1,15 @@
 Expert Meeting and Tutorials
 ============================
 
-
 Coordination meetings
 =====================
+
+* `Coordination Meeting - November 4, 2024 <2024-11-4-coordination>`_
+
+* `Coordination Meeting - October 10, 2024 <2024-10-8-coordination>`_
+
+* `Coordination Meeting - September 6, 2024 <2024-09-6-coordination>`_
+
 * `Coordination Meeting - June 10, 2024 <2024-06-10-coordination>`_
 
 * `Coordination Meeting - May 15, 2024 <2024-05-15-coordination>`_
