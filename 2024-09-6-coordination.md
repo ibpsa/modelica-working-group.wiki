@@ -25,6 +25,8 @@ Agenda
 
 Miscellanous (--)
 
+Presentation from Fabian on CI-pipeline of AixLib with automatic check for naming guidelines. Potential extension to IBPSA library.
+
 Building Simulation 2025 abstract
 
 Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
