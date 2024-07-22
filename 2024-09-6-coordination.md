@@ -70,6 +70,12 @@ Participants
 Minutes
 =======
 
+Fabian presentation discussion
+---------------------------------
+
+
+
+
 Building Simulation 2025 abstract
 ---------------------------------
 
