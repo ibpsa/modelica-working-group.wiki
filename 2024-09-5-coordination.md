@@ -29,19 +29,15 @@ Presentation from Fabian on CI-pipeline of AixLib with automatic check for namin
 
 Building Simulation 2025 abstract
 
-Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
-
 ATES model (Alessandro Maccarini)
 
 ISO 13790 models (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
 
-Modular heat pump (Fabian Wüllhorst)
-
 New state selection (Michael Wetter)
 
-Solar thermal model (Jelger Jansen)
+Refactor actuator travel time (Michael Wetter)
 
 Integration of new models into the library
 
@@ -76,7 +72,7 @@ Fabian presentation discussion
 
 
 
-Building Simulation 2025 abstract
+Building Simulation 2025 Paper
 ---------------------------------
 
 Michael will come out with an outline to be shared. Each library could have a paragraph/page to show those integrated simulations. 
@@ -109,9 +105,9 @@ OCT has been updated and it is a work in progress.
 
 
 
-Solar Thermal Model
+Refactor actuator travel time
 -------------------
-PR merged, moved to IBPSA.
+See issue [#1926](https://github.com/ibpsa/modelica-ibpsa/issues/1926).
 
 
 Integration of new models into the library
