@@ -25,8 +25,6 @@ Agenda
 
 Miscellanous (--)
 
-Presentation from Fabian on CI-pipeline of AixLib with automatic check for naming guidelines. Potential extension to IBPSA library.
-
 Building Simulation 2025 abstract
 
 Refactor actuator travel time (Michael Wetter)
@@ -65,11 +63,6 @@ Participants
 
 Minutes
 =======
-
-Fabian presentation discussion
----------------------------------
-
-
 
 
 Building Simulation 2025 Paper
