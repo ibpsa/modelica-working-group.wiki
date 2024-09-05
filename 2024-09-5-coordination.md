@@ -29,6 +29,8 @@ Presentation from Fabian on CI-pipeline of AixLib with automatic check for namin
 
 Building Simulation 2025 abstract
 
+Refactor actuator travel time (Michael Wetter)
+
 ATES model (Alessandro Maccarini)
 
 ISO 13790 models (Alessandro Maccarini)
@@ -36,8 +38,6 @@ ISO 13790 models (Alessandro Maccarini)
 PV collector, battery and electrical component models (Laura Maier)
 
 New state selection (Michael Wetter)
-
-Refactor actuator travel time (Michael Wetter)
 
 Integration of new models into the library
 
@@ -77,6 +77,11 @@ Building Simulation 2025 Paper
 
 Michael will come out with an outline to be shared. Each library could have a paragraph/page to show those integrated simulations. 
 
+Refactor actuator travel time
+-------------------
+See issue [#1926](https://github.com/ibpsa/modelica-ibpsa/issues/1926).
+
+
 ATES model
 ----------
 
@@ -102,12 +107,6 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1412
 Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
 
 OCT has been updated and it is a work in progress.
-
-
-
-Refactor actuator travel time
--------------------
-See issue [#1926](https://github.com/ibpsa/modelica-ibpsa/issues/1926).
 
 
 Integration of new models into the library
