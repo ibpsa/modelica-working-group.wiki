@@ -25,6 +25,8 @@ Agenda
 
 Miscellanous (--)
 
+Presentation on CI-pipeline of AixLib with automatic check for naming guidelines by Fabian
+
 Building Simulation 2025 abstract
 
 Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
@@ -66,6 +68,9 @@ Participants
 
 Minutes
 =======
+
+Fabian's presentation on CI-pipeline
+---------------------------------
 
 Building Simulation 2025 abstract
 ---------------------------------
