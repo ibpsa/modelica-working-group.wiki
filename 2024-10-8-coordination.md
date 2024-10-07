@@ -23,11 +23,11 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (--)
+Miscellanous (IBPSA Project 2 meeting)
 
-Building Simulation 2025 abstract
+Building Simulation 2025 Paper
 
-Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
+Refactor actuator travel time (Michael Wetter)
 
 ATES model (Alessandro Maccarini)
 
@@ -35,11 +35,9 @@ ISO 13790 models (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
 
-Modular heat pump (Fabian Wüllhorst)
-
 New state selection (Michael Wetter)
 
-Solar thermal model (Jelger Jansen)
+Organic Rankine cycle model (Casper)
 
 Integration of new models into the library
 
@@ -68,20 +66,27 @@ Participants
 Minutes
 =======
 
-Building Simulation 2025 abstract
+
+Building Simulation 2025 Paper
 ---------------------------------
 
 Michael will come out with an outline to be shared. Each library could have a paragraph/page to show those integrated simulations. 
 
+Refactor actuator travel time
+-------------------
+See issue [#1926](https://github.com/ibpsa/modelica-ibpsa/issues/1926).
+Current actuator has rise time modelled by second order filter. Legacy implementation for numerical issues. It always takes the same time do an opening (100% takes 2 minutes, 10% takes 2 minutes). The new implementation is a linear in time (emulates real behavior of motor in an actuator). [https://github.com/lbl-srg/modelica-buildings/issues/3965 has .zip](https://github.com/lbl-srg/modelica-buildings/issues/3965%20has%20.zip) file with benchmarks using different compiler. No clear benefit from a computational standpoint (some became faster, and some became slower). Some models crash, but issues can be resolved (pump starting when valve is closed). For parametrization and model update, Michael suggests to remove the old filter and update naming to more realistic names (using conversion scripts, so process should be quite painless for other libraries). Ettore sent email to Google group to check issue.
+
+
 ATES model
 ----------
 
-Received a first set of simulation results from TU Delft to start the validation process. They used the tool SEAWAT. The idea is to define a few simulation scenarios and compare the simplified Modelica model with SEAWAT. Work in progress.
+Meeting next week with TU DEFT. Defined 4-5 scenarios where Modelica will be compared detailed results.
 
 ISO 13790 models
 ------------------------------
 
-Alessandro finalized the PR, Jelger will find some time to review. If he cannot Louis and Lucas can chip in.
+Jelger did the review and Alessandro addressed it. There is a conflict between branch and master. Alessandro will try to figure it out, and reach out if he cannot solve it. The Jelger to finalize revision.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -99,12 +104,9 @@ Michael work on model initialization? Difference of pressure instead of absolute
 
 OCT has been updated and it is a work in progress.
 
-
-
-Solar Thermal Model
+CHP and organic Rankine cycle
 -------------------
-PR merged, moved to IBPSA.
-
+[#Issue1921](https://github.com/ibpsa/modelica-ibpsa/issues/1921)
 
 Integration of new models into the library
 -------------------
@@ -120,7 +122,6 @@ New models to be developed/integrate:
      * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812)
      * thermal storage (No updates)
      * better dynamic ground coupling of long district pipes (PR merged into Buildings, to be moved to IBPSA)
-     * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
      * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
 
 OpenSCALING project updates
@@ -144,6 +145,9 @@ New action items
 
 Previous action items
 =====================
+
+
+
 
 
 
