@@ -27,7 +27,7 @@ Miscellanous (--)
 
 Presentation on CI-pipeline of AixLib with automatic check for naming guidelines by Fabian
 
-Building Simulation 2025 abstract
+Building Simulation 2025 paper
 
 Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
 
@@ -72,8 +72,8 @@ Minutes
 Fabian's presentation on CI-pipeline
 ---------------------------------
 
-Building Simulation 2025 abstract
----------------------------------
+Building Simulation 2025 paper
+------------------------------
 
 Michael will come out with an outline to be shared. Each library could have a paragraph/page to show those integrated simulations. 
 
