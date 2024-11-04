@@ -29,6 +29,10 @@ Presentation on CI-pipeline of AixLib with automatic check for naming guidelines
 
 Building Simulation 2025 paper
 
+Geothermal models
+
+Heat pumps
+
 Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
 
 ATES model (Alessandro Maccarini)
@@ -61,11 +65,6 @@ Participants
 | Ettore Zanetti, LBNL
 
 
-
-
-
-
-
 Minutes
 =======
 
@@ -77,13 +76,28 @@ Building Simulation 2025 paper
 
 Michael will come out with an outline to be shared. Each library could have a paragraph/page to show those integrated simulations. 
 
+Geothermal models
+-----------------
+
+Is anyone working on 
+- inclined boreholes
+- energy piles
+
+Heat pumps
+----------
+
+Is anyone working on
+- 4 pipe AWHP
+- 6 pipe WWHP
+- Dynamic model for defrost
+
 ATES model
 ----------
 
 Received a first set of simulation results from TU Delft to start the validation process. They used the tool SEAWAT. The idea is to define a few simulation scenarios and compare the simplified Modelica model with SEAWAT. Work in progress.
 
 ISO 13790 models
-------------------------------
+----------------
 
 Alessandro finalized the PR, Jelger will find some time to review. If he cannot Louis and Lucas can chip in.
 
