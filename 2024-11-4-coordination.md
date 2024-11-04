@@ -28,6 +28,10 @@ Miscellanous (Lucas Verleyen issue with merging IBPSA to IDEAS, doodles for next
 
 Building Simulation 2025 Paper
 
+Geothermal models
+
+Heat pumps
+
 ATES model (Alessandro Maccarini)
 
 ISO 13790 models (Alessandro Maccarini)
@@ -55,9 +59,7 @@ Participants
 | Michael Wetter, LBNL
 | Casper Fu, LBNL
 | Ettore Zanetti, LBNL
-| Jelger Jansen, KU Leuven
-| Lucas Verleyen, KU Leuven
-| Massimo Cimmino, Polytechnique Montreal
+
 
 
 
@@ -73,8 +75,20 @@ Building Simulation 2025 Paper
 
 Michael will come out with an outline to be shared.
 
+Geothermal models
+----------
 
+Is anyone working on 
+- inclined boreholes
+- energy piles
+- adding option for coaxial pipes to existing borehole/borefield models
 
+Heat pumps
+----------
+Is anyone working on
+- 4 pipe AWHP
+- 6 pipe WWHP
+- Dynamic model for defrost
 
 ATES model
 ----------
@@ -82,7 +96,7 @@ ATES model
 Alessandro had a meeting with TU Delft, where we agreed on a set of simulation cases that vary based on three parameters: injection temperature (5°C, 20°C, 40°C), building size (10 kW, 100 kW, 1000 kW), and storage cycle (daily, weekly, and seasonal). The TU Delft team is currently running these simulations using SEAWAT. Once they complete their task, we will compare their results with those obtained from the Modelica-based simplified model.
 
 ISO 13790 models
-------------------------------
+----------------
 
 PR ready to be merged. One model and documentation copy pasted?
 
