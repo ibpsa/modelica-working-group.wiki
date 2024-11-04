@@ -8,6 +8,7 @@ Modelica IBPSA Working Group.
 
 
 
+
 Meeting information
 -------------------
 
@@ -23,17 +24,9 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (--)
+Miscellanous (Lucas Verleyen issue with merging IBPSA to IDEAS, doodles for next meetings)
 
-Presentation on CI-pipeline of AixLib with automatic check for naming guidelines by Fabian
-
-Building Simulation 2025 paper
-
-Geothermal models
-
-Heat pumps
-
-Presentation (BESTEST validation for the ISO13790 model Alessandro Maccarini)
+Building Simulation 2025 Paper
 
 ATES model (Alessandro Maccarini)
 
@@ -41,11 +34,9 @@ ISO 13790 models (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
 
-Modular heat pump (Fabian Wüllhorst)
-
 New state selection (Michael Wetter)
 
-Solar thermal model (Jelger Jansen)
+Organic Rankine cycle model (Casper)
 
 Integration of new models into the library
 
@@ -60,47 +51,40 @@ Participants
 ============
 
 
+
 | Michael Wetter, LBNL
 | Casper Fu, LBNL
 | Ettore Zanetti, LBNL
+| Jelger Jansen, KU Leuven
+| Lucas Verleyen, KU Leuven
+| Massimo Cimmino, Polytechnique Montreal
+
+
+
+
 
 
 Minutes
 =======
 
-Fabian's presentation on CI-pipeline
+
+Building Simulation 2025 Paper
 ---------------------------------
 
-Building Simulation 2025 paper
-------------------------------
+Michael will come out with an outline to be shared.
 
-Michael will come out with an outline to be shared. Each library could have a paragraph/page to show those integrated simulations. 
 
-Geothermal models
------------------
 
-Is anyone working on 
-- inclined boreholes
-- energy piles
-- adding option for coaxial pipes to existing borehole/borefield models
-
-Heat pumps
-----------
-
-Is anyone working on
-- 4 pipe AWHP
-- 6 pipe WWHP
-- Dynamic model for defrost
 
 ATES model
 ----------
 
-Received a first set of simulation results from TU Delft to start the validation process. They used the tool SEAWAT. The idea is to define a few simulation scenarios and compare the simplified Modelica model with SEAWAT. Work in progress.
+Alessandro had a meeting with TU Delft, where we agreed on a set of simulation cases that vary based on three parameters: injection temperature (5°C, 20°C, 40°C), building size (10 kW, 100 kW, 1000 kW), and storage cycle (daily, weekly, and seasonal). The TU Delft team is currently running these simulations using SEAWAT. Once they complete their task, we will compare their results with those obtained from the Modelica-based simplified model.
 
 ISO 13790 models
-----------------
+------------------------------
 
-Alessandro finalized the PR, Jelger will find some time to review. If he cannot Louis and Lucas can chip in.
+PR ready to be merged. One model and documentation copy pasted?
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -118,12 +102,10 @@ Michael work on model initialization? Difference of pressure instead of absolute
 
 OCT has been updated and it is a work in progress.
 
-
-
-Solar Thermal Model
+CHP and organic Rankine cycle
 -------------------
-PR merged, moved to IBPSA.
-
+[#Issue1921](https://github.com/ibpsa/modelica-ibpsa/issues/1921)
+Fabian approved pull request, minor things Casper wants to address. Casper mentioned Philosophical question regarding the meaning of Validation model in IBPSA. Casper added a Python script to convert CoolProp fluid properties to Modelica points records. Add script to Resource folder. 
 
 Integration of new models into the library
 -------------------
@@ -136,10 +118,9 @@ New models to be developed/integrate:
      * CDL integration (No updates)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
-     * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812)
+     * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812) (could be moved to IBPSA)
      * thermal storage (No updates)
      * better dynamic ground coupling of long district pipes (PR merged into Buildings, to be moved to IBPSA)
-     * CHP and organic Rankine cycle (Casper is working on a PR for Buildings library)
      * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
 
 OpenSCALING project updates
@@ -163,6 +144,9 @@ New action items
 
 Previous action items
 =====================
+
+
+
 
 
 
