@@ -82,6 +82,7 @@ Geothermal models
 Is anyone working on 
 - inclined boreholes
 - energy piles
+- adding option for coaxial pipes to existing borehole/borefield models
 
 Heat pumps
 ----------
