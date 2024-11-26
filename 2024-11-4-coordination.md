@@ -59,8 +59,12 @@ Participants
 | Michael Wetter, LBNL
 | Casper Fu, LBNL
 | Ettore Zanetti, LBNL
-
-
+| Antoine Gautier, Solamen
+| Alessandro Maccarini, Aalborg university
+| Fabian Wuellhorst, RWTH Aachen
+| Jelger Jansen, KU Leuven
+| Lucas Verleyen, KU Leuven
+| Tobias Spratte, RWTH Aachen
 
 
 
@@ -70,25 +74,31 @@ Minutes
 =======
 
 
+IDEAS merging issues
+--------------------
+IDEAS CI tests generate small errors. The reason might be due to event generation update in weather reader https://github.com/ibpsa/modelica-ibpsa/issues/1716
+
 Building Simulation 2025 Paper
 ---------------------------------
 
-Michael will come out with an outline to be shared.
+Michael shared outline that was discussed. Short space to describe new models, come up with one way to define each model and replicate with other for consistency. Michael to share OverLeaf paper outline with abstract authors. Fabian to come up with first model description structure that other people will follow.
+
 
 Geothermal models
-----------
+-----------------
 
 Is anyone working on 
 - inclined boreholes
 - energy piles
-- adding option for coaxial pipes to existing borehole/borefield models
+- adding option for coaxial pipes to existing borehole/borefield models (check Buildings branch issue2906_iceStoDisCoo)
 
 Heat pumps
 ----------
 Is anyone working on
 - 4 pipe AWHP
-- 6 pipe WWHP
-- Dynamic model for defrost
+- 6 pipe WWHP --> Fabian mentioned model developed by his colleague with multidimensional array performance maps. There is a gap in the Modelica standard library for n-dimensional combi tables.
+
+- Dynamic model for defrost --> Ettore working with Donghun to validate grey box model.
 
 ATES model
 ----------
@@ -98,7 +108,7 @@ Alessandro had a meeting with TU Delft, where we agreed on a set of simulation c
 ISO 13790 models
 ----------------
 
-PR ready to be merged. One model and documentation copy pasted?
+Michael to carry out final review.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -119,7 +129,7 @@ OCT has been updated and it is a work in progress.
 CHP and organic Rankine cycle
 -------------------
 [#Issue1921](https://github.com/ibpsa/modelica-ibpsa/issues/1921)
-Fabian approved pull request, minor things Casper wants to address. Casper mentioned Philosophical question regarding the meaning of Validation model in IBPSA. Casper added a Python script to convert CoolProp fluid properties to Modelica points records. Add script to Resource folder. 
+CHP merged in the library.
 
 Integration of new models into the library
 -------------------
