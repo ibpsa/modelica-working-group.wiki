@@ -60,7 +60,9 @@ Participants
 
 | Michael Wetter, LBNL
 | Casper Fu, LBNL
-| Ettore Zanetti, LBNL
+| Massimo Cimmino, Polytechnique Montreal
+| Alessandro Maccarini, Aalborg University
+| Victor Braciszweski, Smith Group
 | Fabian Wuellhorst, RWTH Aachen
 
 
@@ -74,6 +76,7 @@ Minutes
 Fabian presentation
 -------------------
 
+To be presented next time when Jelger is also present.
 
 Building Simulation 2025 Paper
 ---------------------------------
@@ -83,7 +86,7 @@ Michael shared outline that was discussed. Short space to describe new models, c
 Update to Dymola 2025x
 ----------------------
 
-xxx
+Michael to update CI testing.
 
 CDL integration
 ---------------
@@ -93,6 +96,7 @@ Ready for review.
 
 The CDL specification is at https://obc.lbl.gov/specification/cdl.html
 
+Fabian to provide a review.
 
 Geothermal models
 -----------------
@@ -102,6 +106,13 @@ Is anyone working on
 - energy piles
 - adding option for coaxial pipes to existing borehole/borefield models (check Buildings branch issue2906_iceStoDisCoo)
 
+Massimo plans to first look into horizontal systems, with applications also to pipes.
+
+Inclined boreholes is in discussion with Jianjun, will need different g-function calculations.
+
+Massimo could help on reviewing coaxial pipes.
+See also https://rygancorp.com/our-process/
+
 Heat pumps
 ----------
 Is anyone working on
@@ -110,15 +121,20 @@ Is anyone working on
 
 - Dynamic model for defrost --> Ettore working with Donghun to validate grey box model.
 
+Fabian is working on a validation of a defrost model.
+
 ATES model
 ----------
 
 Alessandro had a meeting with TU Delft, where we agreed on a set of simulation cases that vary based on three parameters: injection temperature (5°C, 20°C, 40°C), building size (10 kW, 100 kW, 1000 kW), and storage cycle (daily, weekly, and seasonal). The TU Delft team is currently running these simulations using SEAWAT. Once they complete their task, we will compare their results with those obtained from the Modelica-based simplified model.
 
+Mohammed will go to TU Delft to work on validation of the Modelica model.
+Expected results before summer 2025.
+
 ISO 13790 models
 ----------------
 
-Michael to carry out final review.
+Moved to the master branch.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -159,10 +175,10 @@ No update.
 New action items
 ================
 
-
-
-
+Work on pull request.
 
 
 Previous action items
 =====================
+
+None.
