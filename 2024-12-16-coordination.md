@@ -40,8 +40,6 @@ PV collector, battery and electrical component models (Laura Maier)
 
 New state selection (Michael Wetter)
 
-Organic Rankine cycle model (Casper)
-
 Integration of new models into the library
 
 OpenSCALING project updates
@@ -78,11 +76,19 @@ Building Simulation 2025 Paper
 
 Michael shared outline that was discussed. Short space to describe new models, come up with one way to define each model and replicate with other for consistency. Michael to share OverLeaf paper outline with abstract authors. Fabian to come up with first model description structure that other people will follow.
 
+CDL integration
+---------------
+
+Michael made PR https://github.com/ibpsa/modelica-ibpsa/pull/1946
+Ready for review.
+
+The CDL specification is at https://obc.lbl.gov/specification/cdl.html
+
 
 Geothermal models
 -----------------
 
-Is anyone working on 
+Is anyone working on
 - inclined boreholes
 - energy piles
 - adding option for coaxial pipes to existing borehole/borefield models (check Buildings branch issue2906_iceStoDisCoo)
@@ -117,14 +123,8 @@ New state selection
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
+Closed for now as this needs more research.
 
-OCT has been updated and it is a work in progress.
-
-CHP and organic Rankine cycle
--------------------
-[#Issue1921](https://github.com/ibpsa/modelica-ibpsa/issues/1921)
-CHP merged in the library.
 
 Integration of new models into the library
 -------------------
@@ -134,7 +134,7 @@ New models to be developed/integrate:
    * APPROVED
      * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
      * validation of models (No updates)
-     * CDL integration (No updates)
+     * CDL integration (https://github.com/ibpsa/modelica-ibpsa/pull/1946)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
      * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812) (could be moved to IBPSA)
@@ -144,14 +144,8 @@ New models to be developed/integrate:
 
 OpenSCALING project updates
 -------------------
-Kick-off meeting in November.
-If interested in an advisory board work with Oliver Lenord to issue NDA contract.
-Come up with requirements:  
-data source
-large models (compilation, simulation, optimization, UQ)
-provide library of models
-computationally expensive ones
-numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
+
+No update.
 
 New action items
 ================
@@ -163,10 +157,3 @@ New action items
 
 Previous action items
 =====================
-
-
-
-
-
-
-
