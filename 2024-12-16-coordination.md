@@ -28,6 +28,10 @@ Miscellanous (Sizing cheat sheet)
 
 Building Simulation 2025 Paper
 
+Update to Dymola 2025x
+
+CDL integration
+
 Geothermal models
 
 Heat pumps
@@ -75,6 +79,11 @@ Building Simulation 2025 Paper
 ---------------------------------
 
 Michael shared outline that was discussed. Short space to describe new models, come up with one way to define each model and replicate with other for consistency. Michael to share OverLeaf paper outline with abstract authors. Fabian to come up with first model description structure that other people will follow.
+
+Update to Dymola 2025x
+----------------------
+
+xxx
 
 CDL integration
 ---------------
