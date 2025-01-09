@@ -24,7 +24,9 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Lucas Verleyen issue with merging IBPSA to IDEAS, doodles for next meetings)
+Miscellanous 
+
+Fabian's presentation on CI pipelines
 
 Building Simulation 2025 Paper
 
@@ -69,6 +71,8 @@ Participants
 Minutes
 =======
 
+Fabian's presentation on CI pipelines
+-------------------------------------
 
 Building Simulation 2025 Paper
 ---------------------------------
