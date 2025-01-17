@@ -81,8 +81,9 @@ Building Simulation 2025 Paper
 All authors:
 - add your name and affiliation in title.
 - add your funding acknowledgement
+- carefully read the paper (or at a minimum your section) to improve writing
 
-Do this today as it affects the page count.
+Address first two items by Monday COB as it affects the page count.
 
 Update to Dymola 2025x
 ----------------------
