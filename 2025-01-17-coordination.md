@@ -24,7 +24,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Fabian presentation on CI testing)
+Miscellanous
 
 Building Simulation 2025 Paper
 
@@ -78,7 +78,11 @@ To be presented next time when Jelger is also present.
 Building Simulation 2025 Paper
 ---------------------------------
 
-Michael shared outline that was discussed. Short space to describe new models, come up with one way to define each model and replicate with other for consistency. Michael to share OverLeaf paper outline with abstract authors. Fabian to come up with first model description structure that other people will follow.
+All authors:
+- add your name and affiliation in title.
+- add your funding acknowledgement
+
+Do this today as it affects the page count.
 
 Update to Dymola 2025x
 ----------------------
