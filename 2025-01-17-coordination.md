@@ -57,9 +57,10 @@ Participants
 
 
 | Michael Wetter, LBNL
-| Casper Fu, LBNL
 | Ettore Zanetti, LBNL
-
+| Jianjun Hu, LBNL
+| Victor Braciszewski, SmithGroup
+| Alessandro Maccarini, Aalborg University 
 
 
 
@@ -99,12 +100,10 @@ Michael to update CI testing.
 CDL integration
 ---------------
 
-Michael made PR https://github.com/ibpsa/modelica-ibpsa/pull/1946
-Ready for review.
+Michael made PR https://github.com/ibpsa/modelica-ibpsa/pull/1946. Fabian reviewed and it is ready to merge.
 
 The CDL specification is at https://obc.lbl.gov/specification/cdl.html
 
-Fabian to provide a review.
 
 Geothermal models
 -----------------
@@ -151,14 +150,6 @@ No updates.
 
 
 
-New state selection
--------------------
-
-https://github.com/ibpsa/modelica-ibpsa/issues/1412
-
-Closed for now as this needs more research.
-
-
 Integration of new models into the library
 -------------------
 
@@ -167,7 +158,6 @@ New models to be developed/integrate:
    * APPROVED
      * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
      * validation of models (No updates)
-     * CDL integration (https://github.com/ibpsa/modelica-ibpsa/pull/1946)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
      * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812) (could be moved to IBPSA)
