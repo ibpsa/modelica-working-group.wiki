@@ -24,7 +24,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous (Lucas Verleyen issue with merging IBPSA to IDEAS, doodles for next meetings)
+Miscellanous (Fabian presentation on CI testing)
 
 Building Simulation 2025 Paper
 
@@ -70,35 +70,68 @@ Minutes
 =======
 
 
+Fabian presentation
+-------------------
+
+To be presented next time when Jelger is also present.
+
 Building Simulation 2025 Paper
 ---------------------------------
 
-Michael will come out with an outline to be shared.
+Michael shared outline that was discussed. Short space to describe new models, come up with one way to define each model and replicate with other for consistency. Michael to share OverLeaf paper outline with abstract authors. Fabian to come up with first model description structure that other people will follow.
+
+Update to Dymola 2025x
+----------------------
+
+Michael to update CI testing.
+
+CDL integration
+---------------
+
+Michael made PR https://github.com/ibpsa/modelica-ibpsa/pull/1946
+Ready for review.
+
+The CDL specification is at https://obc.lbl.gov/specification/cdl.html
+
+Fabian to provide a review.
 
 Geothermal models
-----------
+-----------------
 
-Is anyone working on 
+Is anyone working on
 - inclined boreholes
 - energy piles
-- adding option for coaxial pipes to existing borehole/borefield models
+- adding option for coaxial pipes to existing borehole/borefield models (check Buildings branch issue2906_iceStoDisCoo)
+
+Massimo plans to first look into horizontal systems, with applications also to pipes.
+
+Inclined boreholes is in discussion with Jianjun, will need different g-function calculations.
+
+Massimo could help on reviewing coaxial pipes.
+See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
 Is anyone working on
 - 4 pipe AWHP
-- 6 pipe WWHP
-- Dynamic model for defrost
+- 6 pipe WWHP --> Fabian mentioned model developed by his colleague with multidimensional array performance maps. There is a gap in the Modelica standard library for n-dimensional combi tables.
+
+- Dynamic model for defrost --> Ettore working with Donghun to validate grey box model.
+
+Fabian is working on a validation of a defrost model.
 
 ATES model
 ----------
 
 Alessandro had a meeting with TU Delft, where we agreed on a set of simulation cases that vary based on three parameters: injection temperature (5°C, 20°C, 40°C), building size (10 kW, 100 kW, 1000 kW), and storage cycle (daily, weekly, and seasonal). The TU Delft team is currently running these simulations using SEAWAT. Once they complete their task, we will compare their results with those obtained from the Modelica-based simplified model.
 
+Mohammed will go to TU Delft to work on validation of the Modelica model.
+Expected results before summer 2025.
+
 ISO 13790 models
 ----------------
 
-PR ready to be merged. One model and documentation copy pasted?
+Moved to the master branch.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -112,14 +145,8 @@ New state selection
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
-Michael work on model initialization? Difference of pressure instead of absolute pressure (in theory is better, in numerical simulation it seems inconclusive it depends on the models, scaling seems to work better) Comparison speed vs accuracy? (speed and if models actually run). Maybe use bounded attribute of real variables.
+Closed for now as this needs more research.
 
-OCT has been updated and it is a work in progress.
-
-CHP and organic Rankine cycle
--------------------
-[#Issue1921](https://github.com/ibpsa/modelica-ibpsa/issues/1921)
-Fabian approved pull request, minor things Casper wants to address. Casper mentioned Philosophical question regarding the meaning of Validation model in IBPSA. Casper added a Python script to convert CoolProp fluid properties to Modelica points records. Add script to Resource folder. 
 
 Integration of new models into the library
 -------------------
@@ -129,7 +156,7 @@ New models to be developed/integrate:
    * APPROVED
      * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
      * validation of models (No updates)
-     * CDL integration (No updates)
+     * CDL integration (https://github.com/ibpsa/modelica-ibpsa/pull/1946)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
      * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812) (could be moved to IBPSA)
@@ -139,32 +166,16 @@ New models to be developed/integrate:
 
 OpenSCALING project updates
 -------------------
-Kick-off meeting in November.
-If interested in an advisory board work with Oliver Lenord to issue NDA contract.
-Come up with requirements:  
-data source
-large models (compilation, simulation, optimization, UQ)
-provide library of models
-computationally expensive ones
-numerically problematic ones (see also https://ibpsa.github.io/modelica-challenge-problems/)
+
+No update.
 
 New action items
 ================
 
-
-
-
+Work on pull request.
 
 
 Previous action items
 =====================
 
-
-
-
-
-
-
-
-
-
+None.
