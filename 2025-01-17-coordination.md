@@ -85,6 +85,12 @@ All authors:
 
 Address first two items by Monday COB as it affects the page count.
 
+
+Release library
+---------------
+
+Make release 4.0.0.
+
 Update to Dymola 2025x
 ----------------------
 
