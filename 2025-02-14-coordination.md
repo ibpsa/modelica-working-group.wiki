@@ -26,7 +26,7 @@ Agenda
 
 Fabian's presentation CI testing
 
-Miscellanous
+Miscellanous (IBPSA Modelica Working Group Meeting at International Modelica Conference 2025)
 
 Building Simulation 2025 Paper
 
