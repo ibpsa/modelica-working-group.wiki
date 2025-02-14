@@ -30,6 +30,8 @@ Miscellanous (IBPSA Modelica Working Group Meeting at International Modelica Con
 
 Building Simulation 2025 Paper
 
+BuildingsPy update
+
 Geothermal models
 
 Heat pumps
@@ -89,6 +91,11 @@ Update to Dymola 2025x
 ----------------------
 
 Michael to update CI testing.
+
+BuildingsPy update
+------------------
+
+xxx
 
 CDL integration
 ---------------
