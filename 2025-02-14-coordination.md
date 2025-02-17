@@ -56,8 +56,12 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
-| Casper Fu, LBNL
-
+| H. Casper Fu, LBNL
+| Lucas Verleyen, KU Leuven
+| Adhemar, Modelon
+| Fabian Wüllhorst, RTWH Aachen
+| Jelger Jansen, KU Leuven
+| Victor Braciszewski, Smith Group
 
 
 
@@ -68,24 +72,22 @@ Minutes
 
 Fabian presentation
 -------------------
-
+Fabian showed an interesting continuous integration workflow for Modelica libraries. Main differences with Buildings implementation are:
+- Works on windows computers (locally)
+- Works with GitLab workflows
+- Has interactive plots for debugging
+One issue on LBNL side would be running CI tests automatically from within LBL network (automatically running pushed code is a no from LBNL IT)
 
 
 Building Simulation 2025 Paper
 ---------------------------------
-
-All authors:
-- add your name and affiliation in title.
-- add your funding acknowledgement
-- carefully read the paper (or at a minimum your section) to improve writing
-
-Address first two items by Monday COB as it affects the page count.
+Manuscript finalized and submitted. BS2025 chairs looking for reviewers, reach out if you want to apply.
 
 
 Release library
 ---------------
 
-Make release 4.0.0.
+Make release 4.0.0. This release will have to wait for the new release of BuildingsPy (to be used for IBPSA 4.0.0 release).
 
 Update to Dymola 2025x
 ----------------------
@@ -95,14 +97,12 @@ Michael to update CI testing.
 BuildingsPy update
 ------------------
 
-xxx
+BuildingsPy will be updated to leverage new Dymola2025x feature that allows for simulation without the shadow windows openings making testing easier. See this BuildingsPy issue for more details [Issue590](https://github.com/lbl-srg/BuildingsPy/issues/590). 
 
 CDL integration
 ---------------
 
-Michael made PR https://github.com/ibpsa/modelica-ibpsa/pull/1946. Fabian reviewed and it is ready to merge.
-
-The CDL specification is at https://obc.lbl.gov/specification/cdl.html
+Merged.
 
 
 Geothermal models
@@ -122,13 +122,10 @@ See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
-Is anyone working on
-- 4 pipe AWHP
-- 6 pipe WWHP --> Fabian mentioned model developed by his colleague with multidimensional array performance maps. There is a gap in the Modelica standard library for n-dimensional combi tables.
+Antoine working on 4 pipe AWHP model for Buildilgs. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
+Hard to find WWHP performance maps with high lift. Fabian developed a tool to extrapolate performance maps [vclibpy](https://github.com/RWTH-EBC/vclibpy) from compressor model simple cycle hypothesis. He will aim to give a presentation at one of the next meetings.
 
-- Dynamic model for defrost --> Ettore working with Donghun to validate grey box model.
 
-Fabian is working on a validation of a defrost model.
 
 ATES model
 ----------
