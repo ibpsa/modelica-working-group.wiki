@@ -57,12 +57,6 @@ Participants
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
 | H. Casper Fu, LBNL
-| Lucas Verleyen, KU Leuven
-| Adhemar, Modelon
-| Fabian Wüllhorst, RTWH Aachen
-| Jelger Jansen, KU Leuven
-| Victor Braciszewski, Smith Group
-
 
 
 
