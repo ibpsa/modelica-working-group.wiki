@@ -65,7 +65,7 @@ Participants
 
 Minutes
 =======
-
+No IBPSA Modelica working group workshop at 2025 International Modelica Conference.
 
 
 
