@@ -103,8 +103,9 @@ See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
-Antoine working on 4 pipe AWHP model for Buildilgs. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
-Hard to find WWHP performance maps with high lift. Fabian developed a tool to extrapolate performance maps [vclibpy](https://github.com/RWTH-EBC/vclibpy) from compressor model simple cycle hypothesis. He will aim to give a presentation at one of the next meetings.
+Antoine working on 4 pipe AWHP model for Buildilgs. He is implementing multidimensional tables in Buildings which will not be based on SDF library [Issue1959](https://github.com/ibpsa/modelica-ibpsa/pull/1959) due to SDF not being compliant with Modelica specification. AixLib is going to keep SDF implementation.
+----------
+Hard to find WWHP performance maps with high lift. Fabian developed a tool to extrapolate performance maps [vclibpy](https://github.com/RWTH-EBC/vclibpy) from compressor model simple cycle hypothesis. He will aim to give a presentation next meeting.
 
 
 
