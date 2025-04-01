@@ -51,9 +51,14 @@ Participants
 
 
 
+
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
 | H. Casper Fu, LBNL
+| Lucas Verleyen, KU Leuven
+| Adhemar, Modelon
+| Fabian Wüllhorst, RTWH Aachen
+| Jelger Jansen, KU Leuven
 
 
 
@@ -68,9 +73,7 @@ Minutes
 Release library
 ---------------
 
-Make release 4.0.0. This release will have to wait for the new release of BuildingsPy (to be used for IBPSA 4.0.0 release).
-
-Update to Dymola 2025x
+Make release 4.0.0. BuildingsPy was updated and CI testing updated to use Dymola 2025x.
 ----------------------
 
 Michael to update CI testing.
@@ -78,12 +81,10 @@ Michael to update CI testing.
 BuildingsPy update
 ------------------
 
-BuildingsPy will be updated to leverage new Dymola2025x feature that allows for simulation without the shadow windows openings making testing easier. See this BuildingsPy issue for more details [Issue590](https://github.com/lbl-srg/BuildingsPy/issues/590). 
+BuildingsPy was updated to work with Dymola 2025x. [Issue590](https://github.com/lbl-srg/BuildingsPy/issues/590) was addressed.
 
-CDL integration
----------------
 
-Merged.
+
 
 
 Geothermal models
@@ -103,9 +104,8 @@ See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
-Antoine working on 4 pipe AWHP model for Buildilgs. He is implementing multidimensional tables in Buildings which will not be based on SDF library [Issue1959](https://github.com/ibpsa/modelica-ibpsa/pull/1959) due to SDF not being compliant with Modelica specification. AixLib is going to keep SDF implementation.
-----------
-Hard to find WWHP performance maps with high lift. Fabian developed a tool to extrapolate performance maps [vclibpy](https://github.com/RWTH-EBC/vclibpy) from compressor model simple cycle hypothesis. He will aim to give a presentation next meeting.
+Antoine working on 4 pipe AWHP model for Buildilgs. He is implementing multidimensional tables in Buildings based on SDF library, but not using SDF library directly due to it not being compliant with Modelica specification.  AixLib developers and coordinating with.
+Hard to find WWHP performance maps with high lift. Fabian developed a tool to extrapolate performance maps [vclibpy](https://github.com/RWTH-EBC/vclibpy) from compressor model simple cycle hypothesis. He will aim to give a presentation at one of the next meeting.
 
 
 
