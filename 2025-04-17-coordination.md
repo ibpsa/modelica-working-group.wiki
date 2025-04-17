@@ -44,6 +44,7 @@ OpenSCALING project updates
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
+Possible `HydraulicDiameter` feature and centralized `dpFixed_nominal` UsersGuide. See [AixLib #1588](https://github.com/RWTH-EBC/AixLib/pull/1588/files) and [BESMod temporary fix](https://github.com/RWTH-EBC/BESMod/blob/77_pressureLossesAndDistribution/BESMod/Systems/Hydraulical/Components/HydraulicDiameterParameterOnly.mo)
 
 Participants
 ============
