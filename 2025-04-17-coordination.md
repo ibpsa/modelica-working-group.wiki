@@ -54,15 +54,24 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
-| H. Casper Fu, LBNL
-
-
+| Fabian Wüllhorst, RTWH Aachen
+| Jelger Jansen, KU Leuven
+| Victor Braciszewski, SmithGroup
+| Kathryn Hinkelman, University of Vermont
 
 
 Minutes
 =======
 
 
+Fabian Presentation
+-------------------
+- Presentation very interesting and Fabian to share after removing sensitive images
+Discussion:
+- One of the main issues is that this method excludes heat pump specific
+- Potentially have a representative set of maps in the library for conceptual simulations
+- Revisit current dynamic startup behavior (tau = 30s) seems to be conservative when compared with experimental result. However, this hp model is relatively small. What happens when scaling it up?
+- Comparison between regression models (currently used) and 5D interpolation curves. Get a master student to match manufacturer data to 5D tables and compare.
 
 
 
@@ -144,8 +153,8 @@ No update.
 New action items
 ================
 
-Work on pull request.
-
+Discussion on pressure drop: expose pressure drop parameter in `compute_reisstance` to users. Plan is to make it available with and advanced
+flag.
 
 Previous action items
 =====================
