@@ -24,9 +24,7 @@ Or Telephone:
 Agenda
 ------
 
-Fabian's presentation CI testing
-
-Miscellanous (IBPSA Modelica Working Group Meeting at International Modelica Conference 2025)
+Miscellanous 
 
 Building Simulation 2025 Paper
 
@@ -65,18 +63,11 @@ Minutes
 =======
 
 
-Fabian presentation
--------------------
-Fabian showed an interesting continuous integration workflow for Modelica libraries. Main differences with Buildings implementation are:
-- Works on windows computers (locally)
-- Works with GitLab workflows
-- Has interactive plots for debugging
-One issue on LBNL side would be running CI tests automatically from within LBL network (automatically running pushed code is a no from LBNL IT)
 
 
 Building Simulation 2025 Paper
 ---------------------------------
-Manuscript finalized and submitted. BS2025 chairs looking for reviewers, reach out if you want to apply.
+Presenter?.
 
 
 Release library
