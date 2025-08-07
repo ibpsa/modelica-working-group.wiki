@@ -55,8 +55,15 @@ Participants
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
 | H. Casper Fu, LBNL
-
-
+| Fabian Wüllhorst, RTWH Aachen
+| Jelger Jansen, KU Leuven
+| Victor Braciszewski, SmithGroup
+| Kathryn Hinkelman, University of Vermont
+| Adhemar Joseph Araoz, Modelon
+| Maccarini Alessandro, Aalborg University
+| Filip Jorissen, Builtwins
+| Jelger Jansen, KU Leuven
+| Lucas Verleyen, KU Leuven
 
 
 Minutes
@@ -67,7 +74,7 @@ Minutes
 
 Building Simulation 2025 Paper
 ---------------------------------
-Presenter?.
+Jelger Jansen will present at the BS2025 conference.
 
 
 Release library
@@ -116,18 +123,14 @@ Hard to find WWHP performance maps with high lift. Fabian developed a tool to ex
 ATES model
 ----------
 
-Alessandro had a meeting with TU Delft, where we agreed on a set of simulation cases that vary based on three parameters: injection temperature (5°C, 20°C, 40°C), building size (10 kW, 100 kW, 1000 kW), and storage cycle (daily, weekly, and seasonal). The TU Delft team is currently running these simulations using SEAWAT. Once they complete their task, we will compare their results with those obtained from the Modelica-based simplified model.
-
-Mohammed will go to TU Delft to work on validation of the Modelica model.
-Expected results before summer 2025.
+Mohammaed coming back from TU Delft by the end of June.
 
 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
-No updates.
-
+Someone should step in a finishes given Laura’s may not have availability in incoming months.
 
 Integration of new models into the library
 -------------------
