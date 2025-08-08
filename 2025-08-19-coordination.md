@@ -26,6 +26,8 @@ Agenda
 
 Miscellanous 
 
+Mohammed Burhanuddin Rabani Presentaiton on ATES model
+
 Building Simulation 2025 Paper
 
 BuildingsPy update
@@ -60,7 +62,8 @@ Participants
 Minutes
 =======
 
-
+ATES Model presentation
+---------------------------------
 
 
 Building Simulation 2025 Paper
