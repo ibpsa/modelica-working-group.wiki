@@ -7,8 +7,6 @@ The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
 
 
-
-
 Meeting information
 -------------------
 
@@ -27,8 +25,6 @@ Agenda
 Miscellanous 
 
 Building Simulation 2025 Paper
-
-BuildingsPy update
 
 Geothermal models
 
@@ -54,27 +50,21 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
-| H. Casper Fu, LBNL
-| Fabian Wüllhorst, RTWH Aachen
-| Jelger Jansen, KU Leuven
-| Victor Braciszewski, SmithGroup
-| Kathryn Hinkelman, University of Vermont
-| Adhemar Joseph Araoz, Modelon
-| Maccarini Alessandro, Aalborg University
-| Filip Jorissen, Builtwins
-| Jelger Jansen, KU Leuven
-| Lucas Verleyen, KU Leuven
+
 
 
 Minutes
 =======
 
-
+ATES Model presentation
+---------------------------------
+Mohammed Rabani presented ATES simplified model validation vs SEAWAT.
+It was pointed out that results at 25C are not consistent. It seems discharge cycle was not initialized properly.
 
 
 Building Simulation 2025 Paper
 ---------------------------------
-Jelger Jansen will present at the BS2025 conference.
+Jelger Jansen presented paper, any comments?
 
 
 Release library
@@ -82,20 +72,6 @@ Release library
 
 Make release 4.0.0. This release will have to wait for the new release of BuildingsPy (to be used for IBPSA 4.0.0 release).
 
-Update to Dymola 2025x
-----------------------
-
-Michael to update CI testing.
-
-BuildingsPy update
-------------------
-
-BuildingsPy will be updated to leverage new Dymola2025x feature that allows for simulation without the shadow windows openings making testing easier. See this BuildingsPy issue for more details [Issue590](https://github.com/lbl-srg/BuildingsPy/issues/590). 
-
-CDL integration
----------------
-
-Merged.
 
 
 Geothermal models
@@ -123,7 +99,7 @@ Hard to find WWHP performance maps with high lift. Fabian developed a tool to ex
 ATES model
 ----------
 
-Mohammaed coming back from TU Delft by the end of June.
+Mohammaed is validating model against detailed results from SEAWAT.
 
 
 
