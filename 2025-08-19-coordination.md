@@ -56,6 +56,14 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
+| Mohammed Rabani, Aalborg University
+| Christoph Nytsch-Geusen, Universität der Künste Berlin
+| Joseph Adhemar Araoz, Modelon
+| Alessandro Maccarini, Aalborg University
+| Dre Helmns, Harvey Mudd College
+| Fabian Wuellhorst, RTWTH Aachen
+| Filip Jorissen, Builtwins
+| Kathryn Hinkelman, University of Vermont
 
 
 
@@ -64,6 +72,8 @@ Minutes
 
 ATES Model presentation
 ---------------------------------
+Mohammed Rabani presented ATES simplified model validation vs SEAWAT.
+It was pointed out that results at 25C are not consistent. It seems discharge cycle was not initialized properly.
 
 
 Building Simulation 2025 Paper
@@ -79,17 +89,12 @@ Make release 4.0.0. This release will have to wait for the new release of Buildi
 Update to Dymola 2025x
 ----------------------
 
-Michael to update CI testing.
+Done
 
 BuildingsPy update
 ------------------
 
-BuildingsPy will be updated to leverage new Dymola2025x feature that allows for simulation without the shadow windows openings making testing easier. See this BuildingsPy issue for more details [Issue590](https://github.com/lbl-srg/BuildingsPy/issues/590). 
-
-CDL integration
----------------
-
-Merged.
+Done
 
 
 Geothermal models
@@ -117,7 +122,7 @@ Hard to find WWHP performance maps with high lift. Fabian developed a tool to ex
 ATES model
 ----------
 
-Mohammaed coming back from TU Delft by the end of June.
+Mohammaed is validating model against detailed results from SEAWAT.
 
 
 
