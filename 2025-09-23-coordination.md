@@ -26,6 +26,8 @@ Miscellanous
 
 Building Simulation 2025 Paper
 
+Model improvements
+
 Geothermal models
 
 Heat pumps
@@ -66,6 +68,18 @@ Building Simulation 2025 Paper
 ---------------------------------
 Jelger Jansen presented paper, any comments?
 
+Model improvements
+------------------
+
+1. Refactor interzonal air exchange to improve computing speed and avoid spikes (https://github.com/ibpsa/modelica-ibpsa/pull/2053 and https://github.com/ibpsa/modelica-ibpsa/pull/2055)
+
+2. Example change due to redefinition of `Modelica.Constants.small` in MSL 4.1.0 (https://github.com/ibpsa/modelica-ibpsa/pull/2052)
+
+3. Adding icons to packages (https://github.com/ibpsa/modelica-ibpsa/pull/2045)
+
+4. Example change to avoid simultaneous events that cause verification error (https://github.com/ibpsa/modelica-ibpsa/pull/2047)
+
+5. Improvement of documentation of `CDL.Reals.Ramp` (https://github.com/ibpsa/modelica-ibpsa/pull/2050)
 
 Release library
 ---------------
