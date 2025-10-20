@@ -90,6 +90,7 @@ Make release 4.0.0. This release will have to wait for the new release of Buildi
 
 Geothermal models
 -----------------
+Possibility to add measurement points in g-function borefield models.
 
 Is anyone working on
 - inclined boreholes
