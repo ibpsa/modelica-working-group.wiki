@@ -5,7 +5,7 @@ Coordination meetings
 =====================
 * `Coordination Meeting - January 14, 2026 <2026-01-14-coordination>`_
 
-* `Coordination Meeting - December 9, 2025 <2025-12-9-coordination>`_
+* `Coordination Meeting - December 9, 2025 <2025-12-09-coordination>`_
 
 * `Coordination Meeting - November 7, 2025 <2025-11-07-coordination>`_
 
