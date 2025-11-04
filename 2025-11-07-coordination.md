@@ -22,6 +22,8 @@ Or Telephone:
 Agenda
 ------
 
+Modelon Presentation liquid cooling library
+
 Miscellanous 
 
 Building Simulation 2025 Paper
@@ -58,10 +60,8 @@ Participants
 Minutes
 =======
 
-ATES Model presentation
+Modelon Presentation
 ---------------------------------
-Mohammed Rabani presented ATES simplified model validation vs SEAWAT.
-It was pointed out that results at 25C are not consistent. It seems discharge cycle was not initialized properly.
 
 
 Building Simulation 2025 Paper
