@@ -26,8 +26,6 @@ Modelon Presentation liquid cooling library
 
 Miscellanous 
 
-Building Simulation 2025 Paper
-
 Model improvements
 
 Geothermal models
@@ -64,9 +62,7 @@ Modelon Presentation
 ---------------------------------
 
 
-Building Simulation 2025 Paper
----------------------------------
-Jelger Jansen presented paper, any comments?
+
 
 Model improvements
 ------------------
