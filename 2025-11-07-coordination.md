@@ -52,7 +52,12 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
-
+| Alessandro Maccarini, Aalborg university
+| Filip Jorissen, Builtwins
+| Jelger Jansen, Ku Leuven
+| Lixiang Li, Modelon
+| Adhemar
+| Victor Braciszweski, Smith Group
 
 
 Minutes
@@ -60,7 +65,7 @@ Minutes
 
 Modelon Presentation
 ---------------------------------
-
+Lixiang Li mentioned that there has been growing interest in the HVAC modeling field for Datacenter hyperscalers. The approach in the liquid cooling library is to have m_flow always as a state to removes fast pressure state. Dp always computed from m_flow. This allows better handling of large nonlinear systems. However, the big assumption is that the flow direction needs to be known. Main issue found with customers using Buildings is that they make large models and set them up naively leading to large computational times. Call for to find benchmarks and use cases.
 
 
 
