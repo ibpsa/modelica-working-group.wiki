@@ -24,8 +24,6 @@ Agenda
 
 Miscellanous 
 
-Building Simulation 2025 Paper
-
 Model improvements
 
 Geothermal models
@@ -54,19 +52,10 @@ Participants
 | Ettore Zanetti, LBNL
 
 
-
 Minutes
 =======
 
-ATES Model presentation
----------------------------------
-Mohammed Rabani presented ATES simplified model validation vs SEAWAT.
-It was pointed out that results at 25C are not consistent. It seems discharge cycle was not initialized properly.
 
-
-Building Simulation 2025 Paper
----------------------------------
-Jelger Jansen presented paper, any comments?
 
 Model improvements
 ------------------
@@ -90,6 +79,7 @@ Make release 4.0.0. This release will have to wait for the new release of Buildi
 
 Geothermal models
 -----------------
+Possibility to add measurement points in g-function borefield models.
 
 Is anyone working on
 - inclined boreholes
