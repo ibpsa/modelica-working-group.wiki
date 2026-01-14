@@ -34,6 +34,8 @@ ATES model (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
 
+Weather processing
+
 Integration of new models into the library
 
 OpenSCALING project updates
@@ -50,25 +52,16 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
+| Lone Meertens, Ku Leuven
+| Filip Jorissen, Builtwins
+| Adhemar Araoz
+| Fabian Romer, RTWH Aachen
+| Victor Blacienkenski, Smith Group
 
 
 Minutes
 =======
 
-
-
-Model improvements
-------------------
-
-1. Refactor interzonal air exchange to improve computing speed and avoid spikes (https://github.com/ibpsa/modelica-ibpsa/pull/2053 and https://github.com/ibpsa/modelica-ibpsa/pull/2055)
-
-2. Example change due to redefinition of `Modelica.Constants.small` in MSL 4.1.0 (https://github.com/ibpsa/modelica-ibpsa/pull/2052)
-
-3. Adding icons to packages (https://github.com/ibpsa/modelica-ibpsa/pull/2045)
-
-4. Example change to avoid simultaneous events that cause verification error (https://github.com/ibpsa/modelica-ibpsa/pull/2047)
-
-5. Improvement of documentation of `CDL.Reals.Ramp` (https://github.com/ibpsa/modelica-ibpsa/pull/2050)
 
 Release library
 ---------------
@@ -104,13 +97,20 @@ ATES model
 ----------
 
 Mohammaed is validating model against detailed results from SEAWAT.
-
+Regarding the low-order ATES model, Mohammed is currently finalizing the article. We expect to have a first draft ready shortly after Christmas (Michael, we will share it with you and the other co-authors at that point to gather your feedback). The article focuses on the verification/validation of the ATES Modelica model, and it consists of three main result sections:
+• Comparison between the low-order Modelica model and SEAWAT without vertical heat transfer
+• Comparison between the low-order Modelica model and SEAWAT including vertical heat transfer
+• Comparison between the low-order Modelica model and measured data from the Bispebjerg ATES system
 
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
 
 Someone should step in a finishes given Laura’s may not have availability in incoming months.
+
+Weather processing
+------------------
+Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.
 
 Integration of new models into the library
 -------------------
