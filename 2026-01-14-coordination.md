@@ -56,11 +56,13 @@ Participants
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
-| Lone Meertens, Ku Leuven
+| Lone Meertens, KU Leuven
 | Filip Jorissen, Builtwins
 | Adhemar Araoz
 | Fabian Romer, RTWH Aachen
 | Victor Blacienkenski, Smith Group
+| Kathryn Hinkelman, University of Vermont
+| Jelger Jansen. KU Leuven
 
 
 Minutes
@@ -92,9 +94,7 @@ See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
-Antoine working on 4 pipe AWHP model for Buildilgs. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
-Hard to find WWHP performance maps with high lift. Fabian developed a tool to extrapolate performance maps [vclibpy](https://github.com/RWTH-EBC/vclibpy) from compressor model simple cycle hypothesis. He will aim to give a presentation at one of the next meetings.
-
+Antoine working on 4 pipe AWHP model for Buildings. He is close to finish development with PNNL and then the model will be merged to the Building master. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
 
 
 ATES model
@@ -114,7 +114,8 @@ Someone should step in a finishes given Laura’s may not have availability in i
 
 Weather processing
 ------------------
-Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.
+Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.Use shortest path approach for interpolation in weather preprocessing.
+
 
 Integration of new models into the library
 -------------------
@@ -139,8 +140,11 @@ No update.
 New action items
 ================
 
-Work on pull request.
+Review PR https://github.com/ibpsa/modelica-ibpsa/pull/2072 Filip Jorissen 
 
+Issue from kV units https://github.com/ibpsa/modelica-ibpsa/pull/2072 Jelger Jansen to make issue and reference
+
+American Modelica conference: https://modelica.org/events/american2026/ Papers due on May 1st.
 
 Previous action items
 =====================
