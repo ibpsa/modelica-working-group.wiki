@@ -28,6 +28,8 @@ Agenda
 
 Miscellanous 
 
+Lone Meertens PVT model presentation
+
 Model improvements
 
 Geothermal models
