@@ -26,7 +26,7 @@ Or Telephone:
 Agenda
 ------
 
-Miscellanous 
+Existing pull requests and issues
 
 Model improvements
 
@@ -45,14 +45,8 @@ Integration of new models into the library
 OpenSCALING project updates
 
 
-
-Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
-
-
 Participants
 ============
-
-
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
@@ -68,12 +62,21 @@ Participants
 Minutes
 =======
 
+Existing pull requests and issues
+---------------------------------
+See https://github.com/ibpsa/modelica-ibpsa/pulls
+
+High priority:
+- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068
+
+  Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.Use shortest path approach for interpolation in weather preprocessing.
+
+- Input/output declaration on weather bus, https://github.com/ibpsa/modelica-ibpsa/issues/2091 (Jianjun)
 
 Release library
 ---------------
 
 Make release 4.0.0. This release will have to wait for the new release of BuildingsPy (to be used for IBPSA 4.0.0 release).
-
 
 
 Geothermal models
@@ -111,10 +114,6 @@ PV collector, battery and electrical component models
 -----------------------------------------------------
 
 Someone should step in a finishes given Laura’s may not have availability in incoming months.
-
-Weather processing
-------------------
-Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.Use shortest path approach for interpolation in weather preprocessing.
 
 
 Integration of new models into the library
