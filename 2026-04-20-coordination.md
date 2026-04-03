@@ -26,6 +26,8 @@ Or Telephone:
 Agenda
 ------
 
+Presentation Hubertus
+
 Miscellanous 
 
 Model improvements
@@ -37,6 +39,8 @@ Heat pumps
 ATES model (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
+
+Update preconfigured movers parameter configuration (https://github.com/ibpsa/modelica-ibpsa/issues/2103)
 
 Weather processing
 
