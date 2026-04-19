@@ -137,6 +137,11 @@ OpenSCALING project updates
 
 No update.
 
+AI updates
+-------------------
+
+No update.
+
 New action items
 ================
 
