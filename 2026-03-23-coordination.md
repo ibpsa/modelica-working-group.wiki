@@ -137,6 +137,15 @@ OpenSCALING project updates
 
 No update.
 
+AI Updates
+-----------
+-	They can generate equation models, but you need a lot of “planning” in setting operating boundaries for the AI (avoid algebraic loops etc…)
+-	He is experimenting with different tools
+-	He thinks a lot of the the numerical books are old and AI was not trained on that.
+
+
+No update.
+
 New action items
 ================
 
