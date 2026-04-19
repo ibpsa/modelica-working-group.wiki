@@ -7,10 +7,6 @@ The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
 
 
-The purpose of this meeting is to coordinate the
-Modelica IBPSA Working Group.
-
-
 Meeting information
 -------------------
 
