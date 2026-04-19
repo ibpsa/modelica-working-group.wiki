@@ -7,10 +7,6 @@ The purpose of this meeting is to coordinate the
 Modelica IBPSA Working Group.
 
 
-The purpose of this meeting is to coordinate the
-Modelica IBPSA Working Group.
-
-
 Meeting information
 -------------------
 
@@ -26,9 +22,7 @@ Or Telephone:
 Agenda
 ------
 
-Presentation Hubertus
-
-Miscellanous 
+Existing pull requests and issues
 
 Model improvements
 
@@ -40,23 +34,16 @@ ATES model (Alessandro Maccarini)
 
 PV collector, battery and electrical component models (Laura Maier)
 
-Update preconfigured movers parameter configuration (https://github.com/ibpsa/modelica-ibpsa/issues/2103)
-
 Weather processing
 
 Integration of new models into the library
 
 OpenSCALING project updates
 
-
-
-Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
-
+AI updates
 
 Participants
 ============
-
-
 
 | Michael Wetter, LBNL
 | Ettore Zanetti, LBNL
@@ -66,18 +53,31 @@ Participants
 | Fabian Romer, RTWH Aachen
 | Victor Blacienkenski, Smith Group
 | Kathryn Hinkelman, University of Vermont
-| Jelger Jansen. KU Leuven
+| Jelger Jansen, KU Leuven
+| Hubertus Tummerscheit, REUSE
 
 
 Minutes
 =======
 
+Existing pull requests and issues
+---------------------------------
+See https://github.com/ibpsa/modelica-ibpsa/pulls
+-	Dymola issue with g-function, inconsistency in unit assignment, need reviewer (Lone to review), Michael will add her as collaborator
+-	Update Ubuntu to 2024 and Dymola to 2026x, reviewer (Fabian Romer)
+
+
+High priority:
+- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068
+
+  Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.U se shortest path approach for interpolation in weather preprocessing. Ettore finalizing PR.
+
+- Input/output declaration on weather bus, https://github.com/ibpsa/modelica-ibpsa/issues/2091 (Jianjun)
 
 Release library
 ---------------
 
 Make release 4.0.0. This release will have to wait for the new release of BuildingsPy (to be used for IBPSA 4.0.0 release).
-
 
 
 Geothermal models
@@ -99,7 +99,7 @@ See also https://rygancorp.com/our-process/
 Heat pumps
 ----------
 Antoine working on 4 pipe AWHP model for Buildings. He is close to finish development with PNNL and then the model will be merged to the Building master. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
-
+(For Michael, is this done?)
 
 ATES model
 ----------
@@ -115,10 +115,6 @@ PV collector, battery and electrical component models
 -----------------------------------------------------
 
 Someone should step in a finishes given Laura’s may not have availability in incoming months.
-
-Weather processing
-------------------
-Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.Use shortest path approach for interpolation in weather preprocessing.
 
 
 Integration of new models into the library
