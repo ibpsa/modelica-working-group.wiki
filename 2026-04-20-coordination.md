@@ -63,16 +63,14 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
--	Dymola issue with g-function, inconsistency in unit assignment, need reviewer (Lone to review), Michael will add her as collaborator
--	Update Ubuntu to 2024 and Dymola to 2026x, reviewer (Fabian Romer)
-
+- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109
 
 High priority:
-- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068
+- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.)
 
-  Fix interpolation  wind speed direction between 0 and 360 (right now average is used). Check [PR](https://github.com/RWTH-EBC/AixWeather/pull/73) for Python conversion from the original Java script. Ettore to check .epw to .mos conversion.U se shortest path approach for interpolation in weather preprocessing. Ettore finalizing PR.
-
-- Input/output declaration on weather bus, https://github.com/ibpsa/modelica-ibpsa/issues/2091 (Jianjun)
+Antifreeze media
+- Michael works on a refactoring to allow function calls.
+  Requirement: Calling media properties from Modelica records.
 
 Release library
 ---------------
@@ -99,7 +97,8 @@ See also https://rygancorp.com/our-process/
 Heat pumps
 ----------
 Antoine working on 4 pipe AWHP model for Buildings. He is close to finish development with PNNL and then the model will be merged to the Building master. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
-(For Michael, is this done?)
+
+This is available as Buildings.Fluid.HeatPumps.ModularReversible.TableData2DLoadDepSHC, but not yet in IBPSA.
 
 ATES model
 ----------
@@ -154,4 +153,4 @@ Review PR https://github.com/ibpsa/modelica-ibpsa/pull/2072 Filip Jorissen
 
 Issue from kV units https://github.com/ibpsa/modelica-ibpsa/pull/2072 Jelger Jansen to make issue and reference
 
-American Modelica conference: https://modelica.org/events/american2026/ Papers due on May 1st.
+American Modelica conference: https://modelica.org/events/american2026/ Papers due on May 15st (moved from May 1).
