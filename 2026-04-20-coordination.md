@@ -45,14 +45,14 @@ AI updates
 Participants
 ============
 
-| Adhemar Araoz, University of Rio de Janeiro
-| Anna Dell'Isola, KU Leuven
-| Christoph Nytsch-Geusen, UdK Berlin
-| Fabian Romer, RTWH Aachen
-| Huang Guan, Texas A&M
-| Victor Blacienkenski, Smith Group
-| Michael Wetter, LBNL
-| Yuhang Zhang, Texas A&M
+- Adhemar Araoz, University of Rio de Janeiro
+- Anna Dell'Isola, KU Leuven
+- Christoph Nytsch-Geusen, UdK Berlin
+- Fabian Romer, RTWH Aachen
+- Huang Guan, Texas A&M
+- Victor Blacienkenski, Smith Group
+- Michael Wetter, LBNL
+- Yuhang Zhang, Texas A&M
 
 
 Minutes
