@@ -45,16 +45,14 @@ AI updates
 Participants
 ============
 
-| Michael Wetter, LBNL
-| Ettore Zanetti, LBNL
-| Lone Meertens, KU Leuven
-| Filip Jorissen, Builtwins
-| Adhemar Araoz
+| Adhemar Araoz, University of Rio de Janeiro
+| Anna Dell'Isola, KU Leuven
+| Christoph Nytsch-Geusen, UdK Berlin
 | Fabian Romer, RTWH Aachen
+| Huang Guan, Texas A&M
 | Victor Blacienkenski, Smith Group
-| Kathryn Hinkelman, University of Vermont
-| Jelger Jansen, KU Leuven
-| Hubertus Tummerscheit, REUSE
+| Michael Wetter, LBNL
+| Yuhang Zhang, Texas A&M
 
 
 Minutes
@@ -63,7 +61,7 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
-- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109
+- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Anna to review)
 
 High priority:
 - Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.)
@@ -80,6 +78,10 @@ Make release 4.0.0. This release will have to wait for the new release of Buildi
 
 Geothermal models
 -----------------
+
+Christoph has projects that may lead to measurement data for further validation.
+No other discussions.
+
 Possibility to add measurement points in g-function borefield models.
 
 Is anyone working on
@@ -100,8 +102,13 @@ Antoine working on 4 pipe AWHP model for Buildings. He is close to finish develo
 
 This is available as Buildings.Fluid.HeatPumps.ModularReversible.TableData2DLoadDepSHC, but not yet in IBPSA.
 
+Victor raised need for 6 pipe water-water HP, as described in
+https://github.com/lbl-srg/modelica-buildings/issues/3887
+
 ATES model
 ----------
+
+No discussion.
 
 Mohammaed is validating model against detailed results from SEAWAT.
 Regarding the low-order ATES model, Mohammed is currently finalizing the article. We expect to have a first draft ready shortly after Christmas (Michael, we will share it with you and the other co-authors at that point to gather your feedback). The article focuses on the verification/validation of the ATES Modelica model, and it consists of three main result sections:
@@ -144,13 +151,19 @@ No update.
 New action items
 ================
 
-None.
+Michael to move ZonedBorefields from Buildings to IBPSA.
+
+Michael to update Antifreeze package, currently in revision in Buildings.
+
+Ettore to send doodle for next meetings.
 
 Previous action items
 =====================
 
-Review PR https://github.com/ibpsa/modelica-ibpsa/pull/2072 Filip Jorissen 
+Review PR https://github.com/ibpsa/modelica-ibpsa/pull/2072.
+This is merged.
 
-Issue from kV units https://github.com/ibpsa/modelica-ibpsa/pull/2072 Jelger Jansen to make issue and reference
+Issue from kV units https://github.com/ibpsa/modelica-ibpsa/pull/2072 Jelger Jansen to make issue and reference.
+This is merged.
 
 American Modelica conference: https://modelica.org/events/american2026/ Papers due on May 15st (moved from May 1).
