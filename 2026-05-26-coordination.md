@@ -24,6 +24,8 @@ Agenda
 
 Existing pull requests and issues
 
+Numerical robustness of flow networks
+
 Model improvements
 
 Geothermal models
@@ -69,6 +71,12 @@ High priority:
 Antifreeze media
 - Michael works on a refactoring to allow function calls.
   Requirement: Calling media properties from Modelica records.
+
+Numerical robustness of flow networks
+-------------------------------------
+
+General discussion and feedback about issues that we face certain flow networks (including `FlowSystem` but also `DualFanDualDuct` from Buildings).
+
 
 Release library
 ---------------
