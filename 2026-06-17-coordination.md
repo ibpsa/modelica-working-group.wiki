@@ -61,10 +61,17 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
-- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Anna to review)
 
-High priority:
-- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.)
+Refactoring Fluid.FixedResistances.PressureDrop
+- Tracked through https://github.com/ibpsa/modelica-ibpsa/issues/2131.
+  Test implementation is on Buildings, branch `issue4620_partiallyTurbulentPressureDrop`.
+  The key change in public parameters is a new parameter
+  ```modelica
+  parameter Real n(min=1, max=2) = 2
+    "Flow exponent, n=1 for laminar, n=2 for turbulent"
+    annotation(Evaluate=true);
+  ```
+  This will also be exposed in heat exchanger models.
 
 Antifreeze media
 - Michael works on a refactoring to allow function calls.
@@ -160,10 +167,5 @@ Ettore to send doodle for next meetings.
 Previous action items
 =====================
 
-Review PR https://github.com/ibpsa/modelica-ibpsa/pull/2072.
-This is merged.
-
-Issue from kV units https://github.com/ibpsa/modelica-ibpsa/pull/2072 Jelger Jansen to make issue and reference.
-This is merged.
-
-American Modelica conference: https://modelica.org/events/american2026/ Papers due on May 15st (moved from May 1).
+- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Merged to master)
+- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Merged to master)
