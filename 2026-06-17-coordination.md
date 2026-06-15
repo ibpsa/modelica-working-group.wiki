@@ -21,6 +21,7 @@ Or Telephone:
 
 Agenda
 ------
+Presentation from Francesco on newly developed heat pump model (10-15min)
 
 Existing pull requests and issues
 
