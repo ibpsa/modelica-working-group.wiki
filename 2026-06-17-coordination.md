@@ -47,13 +47,15 @@ Participants
 ============
 
 - Adhemar Araoz, University of Rio de Janeiro
+- Alessandro Maccarini, Aalborg University
+- Mohamad Rabani, Aalborg University
 - Anna Dell'Isola, KU Leuven
-- Christoph Nytsch-Geusen, UdK Berlin
-- Fabian Romer, RTWH Aachen
-- Huang Guan, Texas A&M
+- Carles, AI Tech Austria
+- Lone Meertens, KU Leuven
+- Kathryn Hinkelman, University of Vermont
+- Francesco Bena, University of Padova
 - Victor Blacienkenski, Smith Group
 - Michael Wetter, LBNL
-- Yuhang Zhang, Texas A&M
 
 
 Minutes
@@ -62,6 +64,41 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
+
+ATES model
+----------
+
+Mohammed presents model validation ATES with SEAWATv4.
+
+- Good agreement. Modelica drops a bit faster due to overestimation of temperature losses
+
+
+Mohammaed is validating model against detailed results from SEAWAT.
+Regarding the low-order ATES model, Mohammed is currently finalizing the article. We expect to have a first draft ready shortly after Christmas (Michael, we will share it with you and the other co-authors at that point to gather your feedback). The article focuses on the verification/validation of the ATES Modelica model, and it consists of three main result sections:
+• Comparison between the low-order Modelica model and SEAWAT without vertical heat transfer
+• Comparison between the low-order Modelica model and SEAWAT including vertical heat transfer
+• Comparison between the low-order Modelica model and measured data from the Bispebjerg ATES system
+
+
+Heat pump presentation
+----------------------
+
+Francesco Bena presentat model.
+
+- Trade off between highly detailed and simplified models.
+- Adaptable to use CoolProp.
+- Polynomial compressor model, using EN 12900 and AHRI 540.
+- Cycle based on CoolProp (ExternalMedia), respects superheat and pinchpoint. Uses Dabiri correlations.
+- Four cycle points are steady-state.
+- Cycle can be inverted for defrost.
+- Experimental validation, NMBA around 15% for Q_h and 10% for W_el (probaby due to heat transfer coefficient). TSup has 0.2 K error.
+
+Next steps
+
+- validate cooling mode
+- add frost/defrost model
+- allow multi compressor
+
 
 Model improvements
 ------------------
@@ -77,6 +114,8 @@ Refactoring Fluid.FixedResistances.PressureDrop
   ```
   This will also be exposed in heat exchanger models.
 
+Decision: Move forward with implementation, and expose parameter in other models such as in heat exchangers.
+
 Antifreeze media
 - Michael works on a refactoring to allow function calls.
   Requirement: Calling media properties from Modelica records.
@@ -90,8 +129,7 @@ Make release 4.0.0. This release will have to wait for the new release of Buildi
 Geothermal models
 -----------------
 
-Christoph has projects that may lead to measurement data for further validation.
-No other discussions.
+No discussions.
 
 Possibility to add measurement points in g-function borefield models.
 
@@ -109,6 +147,9 @@ See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
+
+No discussion other than the presentation above.
+
 Antoine working on 4 pipe AWHP model for Buildings. He is close to finish development with PNNL and then the model will be merged to the Building master. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
 
 This is available as Buildings.Fluid.HeatPumps.ModularReversible.TableData2DLoadDepSHC, but not yet in IBPSA.
@@ -116,16 +157,7 @@ This is available as Buildings.Fluid.HeatPumps.ModularReversible.TableData2DLoad
 Victor raised need for 6 pipe water-water HP, as described in
 https://github.com/lbl-srg/modelica-buildings/issues/3887
 
-ATES model
-----------
 
-No discussion.
-
-Mohammaed is validating model against detailed results from SEAWAT.
-Regarding the low-order ATES model, Mohammed is currently finalizing the article. We expect to have a first draft ready shortly after Christmas (Michael, we will share it with you and the other co-authors at that point to gather your feedback). The article focuses on the verification/validation of the ATES Modelica model, and it consists of three main result sections:
-• Comparison between the low-order Modelica model and SEAWAT without vertical heat transfer
-• Comparison between the low-order Modelica model and SEAWAT including vertical heat transfer
-• Comparison between the low-order Modelica model and measured data from the Bispebjerg ATES system
 
 
 PV collector, battery and electrical component models
@@ -163,6 +195,8 @@ New action items
 ================
 
 Michael to move ZonedBorefields from Buildings to IBPSA.
+
+Michael to refactor PressureDrop and models that use it, and merge to IBPSA library.
 
 Michael to update Antifreeze package, currently in revision in Buildings.
 
