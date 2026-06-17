@@ -63,6 +63,9 @@ Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
 
+Model improvements
+------------------
+
 Refactoring Fluid.FixedResistances.PressureDrop
 - Tracked through https://github.com/ibpsa/modelica-ibpsa/issues/2131.
   Test implementation is on Buildings, branch `issue4620_partiallyTurbulentPressureDrop`.
