@@ -3,6 +3,9 @@ Expert Meeting and Tutorials
 
 Coordination meetings
 =====================
+
+* `Coordination Meeting - September 16, 2026 <2026-09-16-coordination>`_
+
 * `Coordination Meeting - July 13, 2026 <2026-07-13-coordination>`_
 
 * `Coordination Meeting - June 17, 2026 <2026-06-17-coordination>`_
