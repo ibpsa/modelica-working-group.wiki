@@ -55,14 +55,15 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
-- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Anna to review)
+- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Anna to review)  -- done, on the master
 
 High priority:
-- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.)
+- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.) -- done, on the master
 
 Antifreeze media
 - Michael works on a refactoring to allow function calls.
   Requirement: Calling media properties from Modelica records.
+  -- done, on the master
 
 Release library
 ---------------
@@ -124,6 +125,7 @@ New models to be developed/integrate:
  * Discussions about others and future development, such as
    * APPROVED
      * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
+       -- to be moved from Buildings.Fluid.HeatExchangers.ThermalWheels for review
      * validation of models (No updates)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
