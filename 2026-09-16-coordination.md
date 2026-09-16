@@ -22,8 +22,6 @@ Or Telephone:
 Agenda
 ------
 
-Presentation from Lone and Victor on borefield model
-
 Existing pull requests and issues
 
 Model improvements
@@ -47,7 +45,12 @@ AI updates
 Participants
 ============
 - Michael Wetter, LBNL
-
+- Lone Meertens
+- Alessandro Maccarini
+- Anna Dell'Isola
+- Christoph Nytsch-Geusen
+- Fabian Roemer
+- Carlos Quaiala
 
 Minutes
 =======
@@ -103,14 +106,7 @@ https://github.com/lbl-srg/modelica-buildings/issues/3887
 ATES model
 ----------
 
-No discussion.
-
-Mohammaed is validating model against detailed results from SEAWAT.
-Regarding the low-order ATES model, Mohammed is currently finalizing the article. We expect to have a first draft ready shortly after Christmas (Michael, we will share it with you and the other co-authors at that point to gather your feedback). The article focuses on the verification/validation of the ATES Modelica model, and it consists of three main result sections:
-• Comparison between the low-order Modelica model and SEAWAT without vertical heat transfer
-• Comparison between the low-order Modelica model and SEAWAT including vertical heat transfer
-• Comparison between the low-order Modelica model and measured data from the Bispebjerg ATES system
-
+Verification model is close to submission.
 
 PV collector, battery and electrical component models
 -----------------------------------------------------
@@ -147,19 +143,12 @@ No update.
 New action items
 ================
 
-Michael to move ZonedBorefields from Buildings to IBPSA.
 
-Michael to update Antifreeze package, currently in revision in Buildings.
-
-Ettore to send doodle for next meetings.
+Michael to move Buildings.Fluid.HeatExchangers.ThermalWheels to IBPSA.
 
 Previous action items
 =====================
 
-Review PR https://github.com/ibpsa/modelica-ibpsa/pull/2072.
-This is merged.
+Michael to move ZonedBorefields from Buildings to IBPSA.
 
-Issue from kV units https://github.com/ibpsa/modelica-ibpsa/pull/2072 Jelger Jansen to make issue and reference.
-This is merged.
-
-American Modelica conference: https://modelica.org/events/american2026/ Papers due on May 15st (moved from May 1).
+Michael to update Antifreeze package, currently in revision in Buildings.
