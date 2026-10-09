@@ -21,6 +21,7 @@ Or Telephone:
 
 Agenda
 ------
+Antoine Gautier (solamen) will present
 
 Existing pull requests and issues
 
@@ -54,6 +55,9 @@ Participants
 
 Minutes
 =======
+
+Antoine presentation
+---------------------------------
 
 Existing pull requests and issues
 ---------------------------------
