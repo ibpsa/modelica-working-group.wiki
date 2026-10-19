@@ -62,15 +62,8 @@ Antoine presentation
 Existing pull requests and issues
 ---------------------------------
 See https://github.com/ibpsa/modelica-ibpsa/pulls
-- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Anna to review)  -- done, on the master
 
-High priority:
-- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.) -- done, on the master
-
-Antifreeze media
-- Michael works on a refactoring to allow function calls.
-  Requirement: Calling media properties from Modelica records.
-  -- done, on the master
+6 PRs need review.
 
 Release library
 ---------------
@@ -80,9 +73,6 @@ Make release 4.0.0. This release will have to wait for the new release of Buildi
 
 Geothermal models
 -----------------
-
-Christoph has projects that may lead to measurement data for further validation.
-No other discussions.
 
 Possibility to add measurement points in g-function borefield models.
 
@@ -106,6 +96,7 @@ This is available as Buildings.Fluid.HeatPumps.ModularReversible.TableData2DLoad
 
 Victor raised need for 6 pipe water-water HP, as described in
 https://github.com/lbl-srg/modelica-buildings/issues/3887
+Antoine will work on this through an LBL task.
 
 ATES model
 ----------
@@ -124,20 +115,12 @@ Integration of new models into the library
 New models to be developed/integrate:
  * Discussions about others and future development, such as
    * APPROVED
-     * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
-       -- to be moved from Buildings.Fluid.HeatExchangers.ThermalWheels for review
      * validation of models (No updates)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
-     * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812) (could be moved to IBPSA)
      * thermal storage (No updates)
      * better dynamic ground coupling of long district pipes (PR merged into Buildings, to be moved to IBPSA)
      * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
-
-OpenSCALING project updates
--------------------
-
-No update.
 
 AI updates
 -------------------
