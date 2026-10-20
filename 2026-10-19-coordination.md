@@ -21,7 +21,7 @@ Or Telephone:
 
 Agenda
 ------
-Antoine Gautier (solamen) will present
+Antoine Gautier (Solamen) will present: see the slides posted at https://github.com/lbl-srg/modelica-buildings/issues/3759#issuecomment-6287124561
 
 Existing pull requests and issues
 
