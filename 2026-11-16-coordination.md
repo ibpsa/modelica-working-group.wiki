@@ -59,15 +59,19 @@ Existing pull requests and issues
 ---------------------------------
 
 [Ensure inverse of flow models are exact inverse functions #2203](https://github.com/ibpsa/modelica-ibpsa/pull/2203).
+- In CI testing, needs a reviewer
 
 [Buildings.Fluid.Geothermal.ZonedBorefields #2196⁠](https://github.com/ibpsa/modelica-ibpsa/pull/2196)
+- In CI testing, needs a reviewer
 
 [feat: add PVTCollectors package from IDEAS](https://github.com/ibpsa/modelica-ibpsa/pull/2160)
+- Is this ready for review?
 
 [Corrected implementation of dynamic flow regime](https://github.com/ibpsa/modelica-ibpsa/pull/2090)
 - [ ] Finish tasks
 
 [Updated image to ubuntu-2604-omc:1.27.2-1](https://github.com/ibpsa/modelica-ibpsa/pull/2207)
+- In CI testing, needs a reviewer
 
 Release library
 ---------------
@@ -97,12 +101,12 @@ See also https://rygancorp.com/our-process/
 
 Heat pumps
 ----------
-Antoine working on 4 pipe AWHP model for Buildings. He is close to finish development with PNNL and then the model will be merged to the Building master. He is implementing multidimensional tables in Buildings based on SDF library and coordinating with AixLib developers.
-
+Antoine developed 4 pipe AWHP model for Buildings.
 This is available as Buildings.Fluid.HeatPumps.ModularReversible.TableData2DLoadDepSHC, but not yet in IBPSA.
 
 Victor raised need for 6 pipe water-water HP, as described in
 https://github.com/lbl-srg/modelica-buildings/issues/3887
+This is worked on by Antoine this calendar year.
 
 ATES model
 ----------
@@ -122,11 +126,11 @@ New models to be developed/integrate:
  * Discussions about others and future development, such as
    * APPROVED
      * enthalpy and energy recovery wheel (Oakridge national lab is working on a model for the Buildings that could be integrated)
-       -- to be moved from Buildings.Fluid.HeatExchangers.ThermalWheels for review
+       -- Done, available now as IBPSA.Fluid.HeatExchangers.ThermalWheels
+     * Zoned borefields (https://github.com/ibpsa/modelica-ibpsa/pull/2196) (in CI testing)
      * validation of models (No updates)
      * preconfigured controls (No updates)
    * NEED MORE DISCUSSION
-     * NEW: Zoned borefields (https://github.com/lbl-srg/modelica-buildings/pull/3812) (could be moved to IBPSA)
      * thermal storage (No updates)
      * better dynamic ground coupling of long district pipes (PR merged into Buildings, to be moved to IBPSA)
      * more geothermal (horizontal loop, slinky loop, others) (Massimo could look into specific modelling efforts that have been done by co-workers)
