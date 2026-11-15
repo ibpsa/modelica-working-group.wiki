@@ -75,6 +75,10 @@ Existing pull requests and issues
 
 Model improvements
 ------------------
+
+Equivalent air temperature calculation according to VDI 6007 (https://github.com/ibpsa/modelica-ibpsa/issues/2183)
+Need someone with access to norm to work on it.
+
 Discuss review process of equations and documentation.
 
 Release library
