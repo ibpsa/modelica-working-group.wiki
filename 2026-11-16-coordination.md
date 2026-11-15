@@ -57,16 +57,17 @@ Minutes
 
 Existing pull requests and issues
 ---------------------------------
-See https://github.com/ibpsa/modelica-ibpsa/pulls
-- Add nominal to integrator: https://github.com/ibpsa/modelica-ibpsa/pull/2109 (Anna to review)  -- done, on the master
 
-High priority:
-- Wind direction, https://github.com/ibpsa/modelica-ibpsa/issues/2068 (Michael to review.) -- done, on the master
+[Ensure inverse of flow models are exact inverse functions #2203](https://github.com/ibpsa/modelica-ibpsa/pull/2203).
 
-Antifreeze media
-- Michael works on a refactoring to allow function calls.
-  Requirement: Calling media properties from Modelica records.
-  -- done, on the master
+[Buildings.Fluid.Geothermal.ZonedBorefields #2196⁠](https://github.com/ibpsa/modelica-ibpsa/pull/2196)
+
+[feat: add PVTCollectors package from IDEAS](https://github.com/ibpsa/modelica-ibpsa/pull/2160)
+
+[Corrected implementation of dynamic flow regime](https://github.com/ibpsa/modelica-ibpsa/pull/2090)
+- [ ] Finish tasks
+
+[Updated image to ubuntu-2604-omc:1.27.2-1](https://github.com/ibpsa/modelica-ibpsa/pull/2207)
 
 Release library
 ---------------
