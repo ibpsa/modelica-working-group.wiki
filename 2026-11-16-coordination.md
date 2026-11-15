@@ -73,6 +73,10 @@ Existing pull requests and issues
 [Updated image to ubuntu-2604-omc:1.27.2-1](https://github.com/ibpsa/modelica-ibpsa/pull/2207)
 - In CI testing, needs a reviewer
 
+Model improvements
+------------------
+Discuss review process of equations and documentation.
+
 Release library
 ---------------
 
