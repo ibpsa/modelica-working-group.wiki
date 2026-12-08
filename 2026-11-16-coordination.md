@@ -45,12 +45,12 @@ AI updates
 Participants
 ============
 - Michael Wetter, LBNL
-- Lone Meertens
+- Joseph Araoz
 - Alessandro Maccarini
-- Anna Dell'Isola
-- Christoph Nytsch-Geusen
-- Fabian Roemer
-- Carlos Quaiala
+- Anna Dell'Isola, KU Leuven
+- Hubertus Temmuscheit
+- Fabian Roemer, RTWH Aachen
+- Victor Braciszeski, Smith group
 
 Minutes
 =======
@@ -59,13 +59,12 @@ Existing pull requests and issues
 ---------------------------------
 
 [Ensure inverse of flow models are exact inverse functions #2203](https://github.com/ibpsa/modelica-ibpsa/pull/2203).
-- In CI testing, needs a reviewer
+- In CI testing, Anna to review
 
-[Buildings.Fluid.Geothermal.ZonedBorefields #2196⁠](https://github.com/ibpsa/modelica-ibpsa/pull/2196)
-- In CI testing, needs a reviewer
+
 
 [feat: add PVTCollectors package from IDEAS](https://github.com/ibpsa/modelica-ibpsa/pull/2160)
-- Is this ready for review?
+- Is this ready for review? Anna said Lone made PR to dev branch
 
 [Corrected implementation of dynamic flow regime](https://github.com/ibpsa/modelica-ibpsa/pull/2090)
 - [ ] Finish tasks
@@ -77,7 +76,7 @@ Model improvements
 ------------------
 
 Equivalent air temperature calculation according to VDI 6007 (https://github.com/ibpsa/modelica-ibpsa/issues/2183)
-Need someone with access to norm to work on it.
+Fabian will take a look.
 
 Discuss review process of equations and documentation.
 
