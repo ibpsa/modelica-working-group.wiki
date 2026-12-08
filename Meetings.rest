@@ -3,6 +3,12 @@ Expert Meeting and Tutorials
 
 Coordination meetings
 =====================
+* `Coordination Meeting - February 10, 2027 <2027-02-10-coordination>`_
+
+* `Coordination Meeting - January 13, 2027 <2027-01-13-coordination>`_
+
+* `Coordination Meeting - December 16, 2026 <2026-12-16-coordination>`_
+
 * `Coordination Meeting - November 16, 2026 <2026-11-16-coordination>`_
 
 * `Coordination Meeting - October 19, 2026 <2026-10-19-coordination>`_
