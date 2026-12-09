@@ -58,9 +58,10 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 
+[How do we address all the bugs found in fluid with reasonable effort ant time #2208](https://github.com/ibpsa/modelica-ibpsa/issues/2208)
+
 [Ensure inverse of flow models are exact inverse functions #2203](https://github.com/ibpsa/modelica-ibpsa/pull/2203).
 - In CI testing, Anna to review
-
 
 
 [feat: add PVTCollectors package from IDEAS](https://github.com/ibpsa/modelica-ibpsa/pull/2160)
