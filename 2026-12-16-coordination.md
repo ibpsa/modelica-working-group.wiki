@@ -44,6 +44,8 @@ AI updates
 
 Participants
 ============
+
+*To be updated*
 - Michael Wetter, LBNL
 - Joseph Araoz
 - Alessandro Maccarini
@@ -58,20 +60,18 @@ Minutes
 Existing pull requests and issues
 ---------------------------------
 
-[How do we address all the bugs found in fluid with reasonable effort ant time #2208](https://github.com/ibpsa/modelica-ibpsa/issues/2208)
-
-[Ensure inverse of flow models are exact inverse functions #2203](https://github.com/ibpsa/modelica-ibpsa/pull/2203).
-- In CI testing, Anna to review
-
+[Fluid package review (borehole models)](https://github.com/ibpsa/modelica-ibpsa/pull/2210)
+- Address https://github.com/ibpsa/modelica-ibpsa/pull/2210#discussion_r4845426909
+- Implement Lone's suggested changes
 
 [feat: add PVTCollectors package from IDEAS](https://github.com/ibpsa/modelica-ibpsa/pull/2160)
 - Is this ready for review? Anna said Lone made PR to dev branch
 
+[How do we address all the bugs found in library with reasonable effort and time Buildings #4960](https://github.com/lbl-srg/modelica-buildings/pull/4961)
+
+
 [Corrected implementation of dynamic flow regime](https://github.com/ibpsa/modelica-ibpsa/pull/2090)
 - [ ] Finish tasks
-
-[Updated image to ubuntu-2604-omc:1.27.2-1](https://github.com/ibpsa/modelica-ibpsa/pull/2207)
-- In CI testing, needs a reviewer
 
 Model improvements
 ------------------
@@ -79,7 +79,6 @@ Model improvements
 Equivalent air temperature calculation according to VDI 6007 (https://github.com/ibpsa/modelica-ibpsa/issues/2183)
 Fabian will take a look.
 
-Discuss review process of equations and documentation.
 
 Release library
 ---------------
